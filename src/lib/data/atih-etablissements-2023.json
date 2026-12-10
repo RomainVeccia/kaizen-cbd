@@ -1,0 +1,3698 @@
+{
+  "970100400": {
+    "finess": "970100400",
+    "nom": "CH LOUIS CONSTANT FLEMING",
+    "accouchements": 532,
+    "tauxCesarienne": 25.6,
+    "tauxPeridurale": 55.3,
+    "tauxEpisiotomie": 3.5
+  },
+  "970100392": {
+    "finess": "970100392",
+    "nom": "CH DE LA BASSE -TERRE",
+    "accouchements": 605,
+    "tauxCesarienne": 21.5,
+    "tauxPeridurale": 66.5,
+    "tauxEpisiotomie": null
+  },
+  "970100442": {
+    "finess": "970100442",
+    "nom": "CHU DE POINTE-A-PITRE/ABYMES",
+    "accouchements": 2315,
+    "tauxCesarienne": 21.7,
+    "tauxPeridurale": 65.7,
+    "tauxEpisiotomie": 1.0
+  },
+  "970107249": {
+    "finess": "970107249",
+    "nom": "CLINIQUE LES EAUX CLAIRES",
+    "accouchements": 914,
+    "tauxCesarienne": 16.4,
+    "tauxPeridurale": 64.1,
+    "tauxEpisiotomie": 1.4
+  },
+  "970202313": {
+    "finess": "970202313",
+    "nom": "CLINIQUE SAINT PAUL",
+    "accouchements": 791,
+    "tauxCesarienne": 19.6,
+    "tauxPeridurale": 84.6,
+    "tauxEpisiotomie": 2.0
+  },
+  "970211223": {
+    "finess": "970211223",
+    "nom": "CHU DE MARTINIQUE SITE DE TRINITE",
+    "accouchements": 170,
+    "tauxCesarienne": 18.2,
+    "tauxPeridurale": 70.5,
+    "tauxEpisiotomie": 8.6
+  },
+  "970211256": {
+    "finess": "970211256",
+    "nom": "CHU DE MARTINIQUE SITE MERE ENFANT",
+    "accouchements": 2297,
+    "tauxCesarienne": 19.8,
+    "tauxPeridurale": 75.5,
+    "tauxEpisiotomie": 4.5
+  },
+  "970300026": {
+    "finess": "970300026",
+    "nom": "CH DE CAYENNE",
+    "accouchements": 3547,
+    "tauxCesarienne": 22.3,
+    "tauxPeridurale": 48.5,
+    "tauxEpisiotomie": 3.1
+  },
+  "970300083": {
+    "finess": "970300083",
+    "nom": "CH FRANCK-JOLY",
+    "accouchements": 3284,
+    "tauxCesarienne": 12.9,
+    "tauxPeridurale": 23.5,
+    "tauxEpisiotomie": 0.9
+  },
+  "970305637": {
+    "finess": "970305637",
+    "nom": "CHIC DE KOUROU",
+    "accouchements": 726,
+    "tauxCesarienne": 18.6,
+    "tauxPeridurale": 42.8,
+    "tauxEpisiotomie": 7.6
+  },
+  "970400024": {
+    "finess": "970400024",
+    "nom": "CHU SITE FELIX GUYON (SAINT DENIS)",
+    "accouchements": 2510,
+    "tauxCesarienne": 23.7,
+    "tauxPeridurale": 68.7,
+    "tauxEpisiotomie": 4.6
+  },
+  "970400073": {
+    "finess": "970400073",
+    "nom": "GHER (SAINT-BENOIT)",
+    "accouchements": 1381,
+    "tauxCesarienne": 19.8,
+    "tauxPeridurale": 48.8,
+    "tauxEpisiotomie": 6.6
+  },
+  "970462107": {
+    "finess": "970462107",
+    "nom": "CLINIQUE SAINTE CLOTILDE",
+    "accouchements": 1551,
+    "tauxCesarienne": 17.9,
+    "tauxPeridurale": 71.4,
+    "tauxEpisiotomie": 4.9
+  },
+  "970400065": {
+    "finess": "970400065",
+    "nom": "CH OUEST REUNION",
+    "accouchements": 1997,
+    "tauxCesarienne": 20.2,
+    "tauxPeridurale": 78.3,
+    "tauxEpisiotomie": 2.6
+  },
+  "970462024": {
+    "finess": "970462024",
+    "nom": "CLINIQUE JEANNE D'ARC",
+    "accouchements": 42,
+    "tauxCesarienne": 26.2,
+    "tauxPeridurale": 64.5,
+    "tauxEpisiotomie": null
+  },
+  "970462081": {
+    "finess": "970462081",
+    "nom": "CLINIQUE LES ORCHIDEES",
+    "accouchements": 822,
+    "tauxCesarienne": 29.1,
+    "tauxPeridurale": 76.8,
+    "tauxEpisiotomie": 4.1
+  },
+  "970400057": {
+    "finess": "970400057",
+    "nom": "CHU SITE SUD (SAINT PIERRE)",
+    "accouchements": 3624,
+    "tauxCesarienne": 20.5,
+    "tauxPeridurale": 83.3,
+    "tauxEpisiotomie": 1.7
+  },
+  "970462073": {
+    "finess": "970462073",
+    "nom": "CLINIQUE DURIEUX",
+    "accouchements": 870,
+    "tauxCesarienne": 17.9,
+    "tauxPeridurale": 79.8,
+    "tauxEpisiotomie": 2.2
+  },
+  "980500011": {
+    "finess": "980500011",
+    "nom": "CH DE MAYOTTE",
+    "accouchements": 9326,
+    "tauxCesarienne": 14.8,
+    "tauxPeridurale": 17.2,
+    "tauxEpisiotomie": 1.3
+  },
+  "940000573": {
+    "finess": "940000573",
+    "nom": "CHIC DE CRETEIL",
+    "accouchements": 2334,
+    "tauxCesarienne": 32.0,
+    "tauxPeridurale": 86.8,
+    "tauxEpisiotomie": 12.7
+  },
+  "940000599": {
+    "finess": "940000599",
+    "nom": "CHIC LUCIE ET RAYMOND AUBRAC",
+    "accouchements": 3004,
+    "tauxCesarienne": 21.5,
+    "tauxPeridurale": 89.8,
+    "tauxEpisiotomie": 6.8
+  },
+  "940006679": {
+    "finess": "940006679",
+    "nom": "HÔPITAL PRIVÉ DE MARNE-LA-VALLÉE",
+    "accouchements": 1883,
+    "tauxCesarienne": 26.8,
+    "tauxPeridurale": 83.1,
+    "tauxEpisiotomie": 4.0
+  },
+  "940016868": {
+    "finess": "940016868",
+    "nom": "LES HÔPITAUX DE SAINT MAURICE",
+    "accouchements": 3485,
+    "tauxCesarienne": 20.9,
+    "tauxPeridurale": 91.8,
+    "tauxEpisiotomie": 13.4
+  },
+  "940100043": {
+    "finess": "940100043",
+    "nom": "CHU PARIS SUD SITE KREMLIN BICETRE APHP",
+    "accouchements": 3507,
+    "tauxCesarienne": 24.6,
+    "tauxPeridurale": 91.5,
+    "tauxEpisiotomie": 5.3
+  },
+  "940300270": {
+    "finess": "940300270",
+    "nom": "HÔPITAL PRIVÉ ARMAND BRILLARD",
+    "accouchements": 1494,
+    "tauxCesarienne": 23.5,
+    "tauxPeridurale": 93.9,
+    "tauxEpisiotomie": 3.6
+  },
+  "940300379": {
+    "finess": "940300379",
+    "nom": "CLINIQUE GASTON METIVET",
+    "accouchements": 833,
+    "tauxCesarienne": 22.7,
+    "tauxPeridurale": 87.1,
+    "tauxEpisiotomie": null
+  },
+  "940300551": {
+    "finess": "940300551",
+    "nom": "HÔPITAL PRIVÉ DE VITRY SITE NORIETS",
+    "accouchements": 728,
+    "tauxCesarienne": 25.4,
+    "tauxPeridurale": 77.2,
+    "tauxEpisiotomie": 7.7
+  },
+  "940300569": {
+    "finess": "940300569",
+    "nom": "HÔPITAL PRIVÉ DE VITRY SITE PASTEUR",
+    "accouchements": 322,
+    "tauxCesarienne": 26.1,
+    "tauxPeridurale": 79.8,
+    "tauxEpisiotomie": 5.0
+  },
+  "770000149": {
+    "finess": "770000149",
+    "nom": "CH SUD SEINE ET MARNE FONTAINEBLEAU",
+    "accouchements": 1427,
+    "tauxCesarienne": 19.8,
+    "tauxPeridurale": 83.2,
+    "tauxEpisiotomie": 6.3
+  },
+  "770000156": {
+    "finess": "770000156",
+    "nom": "CH DE MELUN SITE SANTÉPOLE",
+    "accouchements": 3340,
+    "tauxCesarienne": 24.5,
+    "tauxPeridurale": 81.0,
+    "tauxEpisiotomie": 7.8
+  },
+  "770000164": {
+    "finess": "770000164",
+    "nom": "CH SUD SEINE ET MARNE SITE MONTEREAU",
+    "accouchements": 509,
+    "tauxCesarienne": 25.3,
+    "tauxPeridurale": 83.9,
+    "tauxEpisiotomie": 9.5
+  },
+  "910000272": {
+    "finess": "910000272",
+    "nom": "CH D ARPAJON",
+    "accouchements": 1280,
+    "tauxCesarienne": 24.4,
+    "tauxPeridurale": 84.2,
+    "tauxEpisiotomie": 10.0
+  },
+  "910000298": {
+    "finess": "910000298",
+    "nom": "CH DE LONGJUMEAU",
+    "accouchements": 1888,
+    "tauxCesarienne": 25.6,
+    "tauxPeridurale": 75.3,
+    "tauxEpisiotomie": 9.5
+  },
+  "910000306": {
+    "finess": "910000306",
+    "nom": "CH D ORSAY",
+    "accouchements": 1195,
+    "tauxCesarienne": 17.7,
+    "tauxPeridurale": 79.3,
+    "tauxEpisiotomie": 12.3
+  },
+  "910001973": {
+    "finess": "910001973",
+    "nom": "CH DOURDAN ETAMPES SITE ETAMPES",
+    "accouchements": 1076,
+    "tauxCesarienne": 28.3,
+    "tauxPeridurale": 79.5,
+    "tauxEpisiotomie": 14.0
+  },
+  "910020254": {
+    "finess": "910020254",
+    "nom": "CH SUD FRANCILIEN SITE JEAN JAURES",
+    "accouchements": 4699,
+    "tauxCesarienne": 26.8,
+    "tauxPeridurale": 88.9,
+    "tauxEpisiotomie": 18.0
+  },
+  "910300144": {
+    "finess": "910300144",
+    "nom": "CENTRE MÉDICO CHIRURGICAL ET OBSTÉTRICAL D EVRY",
+    "accouchements": 601,
+    "tauxCesarienne": 25.8,
+    "tauxPeridurale": 80.0,
+    "tauxEpisiotomie": 15.2
+  },
+  "910300177": {
+    "finess": "910300177",
+    "nom": "CLINIQUE DE L'YVETTE",
+    "accouchements": 808,
+    "tauxCesarienne": 26.2,
+    "tauxPeridurale": 82.6,
+    "tauxEpisiotomie": 4.9
+  },
+  "910803543": {
+    "finess": "910803543",
+    "nom": "HÔPITAL PRIVÉ CLAUDE GALIEN",
+    "accouchements": 917,
+    "tauxCesarienne": 26.3,
+    "tauxPeridurale": 87.1,
+    "tauxEpisiotomie": 6.2
+  },
+  "910805357": {
+    "finess": "910805357",
+    "nom": "CLINIQUE DE L ESSONNE",
+    "accouchements": 520,
+    "tauxCesarienne": 27.1,
+    "tauxPeridurale": 78.6,
+    "tauxEpisiotomie": 7.4
+  },
+  "780000287": {
+    "finess": "780000287",
+    "nom": "CH FRANCOIS QUESNAY MANTES",
+    "accouchements": 2116,
+    "tauxCesarienne": 23.8,
+    "tauxPeridurale": 86.5,
+    "tauxEpisiotomie": 11.5
+  },
+  "780000295": {
+    "finess": "780000295",
+    "nom": "CHIC DE MEULAN LES MUREAUX",
+    "accouchements": 684,
+    "tauxCesarienne": 26.0,
+    "tauxPeridurale": 82.2,
+    "tauxEpisiotomie": 6.5
+  },
+  "780000311": {
+    "finess": "780000311",
+    "nom": "CHIC POISSY ST GERMAIN SITE DE POISSY",
+    "accouchements": 4070,
+    "tauxCesarienne": 29.3,
+    "tauxPeridurale": 87.4,
+    "tauxEpisiotomie": 6.4
+  },
+  "780000329": {
+    "finess": "780000329",
+    "nom": "CH DE RAMBOUILLET",
+    "accouchements": 1610,
+    "tauxCesarienne": 20.2,
+    "tauxPeridurale": 83.4,
+    "tauxEpisiotomie": 7.2
+  },
+  "780018727": {
+    "finess": "780018727",
+    "nom": "CLINIQUE SAINT GERMAIN",
+    "accouchements": 548,
+    "tauxCesarienne": 31.4,
+    "tauxPeridurale": 89.6,
+    "tauxEpisiotomie": 6.1
+  },
+  "780300323": {
+    "finess": "780300323",
+    "nom": "HÔPITAL PRIVÉ FRANCISCAINES",
+    "accouchements": 780,
+    "tauxCesarienne": 38.2,
+    "tauxPeridurale": 92.5,
+    "tauxEpisiotomie": 2.9
+  },
+  "780300406": {
+    "finess": "780300406",
+    "nom": "HÔPITAL PRIVÉ DE PARLY II",
+    "accouchements": 1026,
+    "tauxCesarienne": 30.1,
+    "tauxPeridurale": 90.9,
+    "tauxEpisiotomie": 9.3
+  },
+  "780300422": {
+    "finess": "780300422",
+    "nom": "HÔPITAL PRIVÉ DE L OUEST PARISIEN",
+    "accouchements": 708,
+    "tauxCesarienne": 28.8,
+    "tauxPeridurale": 83.1,
+    "tauxEpisiotomie": 5.4
+  },
+  "780800256": {
+    "finess": "780800256",
+    "nom": "CH DE VERSAILLES SITE ANDRE MIGNOT",
+    "accouchements": 2839,
+    "tauxCesarienne": 19.8,
+    "tauxPeridurale": 91.1,
+    "tauxEpisiotomie": 5.9
+  },
+  "950000307": {
+    "finess": "950000307",
+    "nom": "CH VICTOR DUPOUY",
+    "accouchements": 3058,
+    "tauxCesarienne": 19.9,
+    "tauxPeridurale": 77.7,
+    "tauxEpisiotomie": 7.4
+  },
+  "950000315": {
+    "finess": "950000315",
+    "nom": "HÔPITAL NOVO SITE BEAUMONT SUR OISE",
+    "accouchements": 1166,
+    "tauxCesarienne": 14.0,
+    "tauxPeridurale": 84.4,
+    "tauxEpisiotomie": 5.2
+  },
+  "950000323": {
+    "finess": "950000323",
+    "nom": "GHEM SIMONE VEIL SITE EAUBONNE",
+    "accouchements": 3289,
+    "tauxCesarienne": 18.6,
+    "tauxPeridurale": 82.2,
+    "tauxEpisiotomie": 12.7
+  },
+  "950000331": {
+    "finess": "950000331",
+    "nom": "CH GENERAL DE GONESSE",
+    "accouchements": 2542,
+    "tauxCesarienne": 23.9,
+    "tauxPeridurale": 83.0,
+    "tauxEpisiotomie": 8.5
+  },
+  "950000364": {
+    "finess": "950000364",
+    "nom": "CH NOVO SITE RENE DUBOS",
+    "accouchements": 4076,
+    "tauxCesarienne": 23.3,
+    "tauxPeridurale": 75.3,
+    "tauxEpisiotomie": 6.3
+  },
+  "950300202": {
+    "finess": "950300202",
+    "nom": "CLINIQUE CONTI",
+    "accouchements": 693,
+    "tauxCesarienne": 26.0,
+    "tauxPeridurale": 87.7,
+    "tauxEpisiotomie": null
+  },
+  "950300277": {
+    "finess": "950300277",
+    "nom": "HÔPITAL PRIVÉ NORD PARISIEN",
+    "accouchements": 1111,
+    "tauxCesarienne": 21.0,
+    "tauxPeridurale": 77.0,
+    "tauxEpisiotomie": null
+  },
+  "950807982": {
+    "finess": "950807982",
+    "nom": "CLINIQUE CLAUDE BERNARD",
+    "accouchements": 1514,
+    "tauxCesarienne": 34.9,
+    "tauxPeridurale": 91.1,
+    "tauxEpisiotomie": 6.6
+  },
+  "920000577": {
+    "finess": "920000577",
+    "nom": "CH DE NANTERRE",
+    "accouchements": 1290,
+    "tauxCesarienne": 15.0,
+    "tauxPeridurale": 69.7,
+    "tauxEpisiotomie": null
+  },
+  "920000585": {
+    "finess": "920000585",
+    "nom": "CH RIVES DE SEINE SITE NEUILLY S/SEINE",
+    "accouchements": 1824,
+    "tauxCesarienne": 19.1,
+    "tauxPeridurale": 84.5,
+    "tauxEpisiotomie": 8.0
+  },
+  "920000619": {
+    "finess": "920000619",
+    "nom": "CH DES QUATRE VILLES SITE ST CLOUD",
+    "accouchements": 2339,
+    "tauxCesarienne": 21.6,
+    "tauxPeridurale": 92.1,
+    "tauxEpisiotomie": 10.6
+  },
+  "920000643": {
+    "finess": "920000643",
+    "nom": "INSTITUT HOSPITALIER FRANCO-BRITANIQUE - SITE KLEBER",
+    "accouchements": 1868,
+    "tauxCesarienne": 18.8,
+    "tauxPeridurale": 85.7,
+    "tauxEpisiotomie": 13.3
+  },
+  "920000650": {
+    "finess": "920000650",
+    "nom": "HÔPITAL FOCH",
+    "accouchements": 3442,
+    "tauxCesarienne": 26.1,
+    "tauxPeridurale": 91.7,
+    "tauxEpisiotomie": 7.6
+  },
+  "920100021": {
+    "finess": "920100021",
+    "nom": "CHU PARIS SUD SITE ANTOINE BECLERE APHP",
+    "accouchements": 3565,
+    "tauxCesarienne": 26.3,
+    "tauxPeridurale": 94.6,
+    "tauxEpisiotomie": 8.9
+  },
+  "920100039": {
+    "finess": "920100039",
+    "nom": "CHU PARIS NORD SITE BEAUJON APHP",
+    "accouchements": 1581,
+    "tauxCesarienne": 19.7,
+    "tauxPeridurale": 83.9,
+    "tauxEpisiotomie": 5.8
+  },
+  "920100047": {
+    "finess": "920100047",
+    "nom": "CHU PARIS NORD SITE LOUIS MOURIER APHP",
+    "accouchements": 3078,
+    "tauxCesarienne": 21.5,
+    "tauxPeridurale": 88.0,
+    "tauxEpisiotomie": 3.3
+  },
+  "920300043": {
+    "finess": "920300043",
+    "nom": "HÔPITAL PRIVÉ D ANTONY",
+    "accouchements": 2547,
+    "tauxCesarienne": 20.3,
+    "tauxPeridurale": 93.3,
+    "tauxEpisiotomie": 7.7
+  },
+  "920300787": {
+    "finess": "920300787",
+    "nom": "HÔPITAL AMERICAIN",
+    "accouchements": 731,
+    "tauxCesarienne": 35.2,
+    "tauxPeridurale": 93.9,
+    "tauxEpisiotomie": 4.2
+  },
+  "770000131": {
+    "finess": "770000131",
+    "nom": "CH DE COULOMMIERS",
+    "accouchements": 724,
+    "tauxCesarienne": 19.1,
+    "tauxPeridurale": 76.8,
+    "tauxEpisiotomie": 14.3
+  },
+  "770000172": {
+    "finess": "770000172",
+    "nom": "CH DE PROVINS LEON BINET",
+    "accouchements": 548,
+    "tauxCesarienne": 25.2,
+    "tauxPeridurale": 85.1,
+    "tauxEpisiotomie": 14.6
+  },
+  "770000446": {
+    "finess": "770000446",
+    "nom": "CH DE MEAUX SITE SAINT FARON",
+    "accouchements": 2932,
+    "tauxCesarienne": 27.2,
+    "tauxPeridurale": 90.5,
+    "tauxEpisiotomie": 8.9
+  },
+  "770019032": {
+    "finess": "770019032",
+    "nom": "GHEF MARNE LA VALLEE SITE JOSSIGNY",
+    "accouchements": 3356,
+    "tauxCesarienne": 18.2,
+    "tauxPeridurale": 86.9,
+    "tauxEpisiotomie": 2.2
+  },
+  "770790707": {
+    "finess": "770790707",
+    "nom": "CLINIQUE DE TOURNAN",
+    "accouchements": 432,
+    "tauxCesarienne": 25.2,
+    "tauxPeridurale": 72.8,
+    "tauxEpisiotomie": 12.7
+  },
+  "930000286": {
+    "finess": "930000286",
+    "nom": "GHI LE RAINCY MONTFERMEIL",
+    "accouchements": 2049,
+    "tauxCesarienne": 18.4,
+    "tauxPeridurale": 84.6,
+    "tauxEpisiotomie": 8.3
+  },
+  "930000302": {
+    "finess": "930000302",
+    "nom": "CHIC ANDRE GREGOIRE",
+    "accouchements": 2942,
+    "tauxCesarienne": 21.6,
+    "tauxPeridurale": 86.9,
+    "tauxEpisiotomie": 8.0
+  },
+  "930000328": {
+    "finess": "930000328",
+    "nom": "CH GENERAL DELAFONTAINE",
+    "accouchements": 3616,
+    "tauxCesarienne": 29.2,
+    "tauxPeridurale": 86.3,
+    "tauxEpisiotomie": 5.8
+  },
+  "930000336": {
+    "finess": "930000336",
+    "nom": "CHIC ROBERT BALLANGER",
+    "accouchements": 3093,
+    "tauxCesarienne": 23.5,
+    "tauxPeridurale": 80.9,
+    "tauxEpisiotomie": 9.8
+  },
+  "930100045": {
+    "finess": "930100045",
+    "nom": "CHU PARIS SITE JEAN VERDIER APHP",
+    "accouchements": 2106,
+    "tauxCesarienne": 24.3,
+    "tauxPeridurale": 78.6,
+    "tauxEpisiotomie": 14.8
+  },
+  "930300025": {
+    "finess": "930300025",
+    "nom": "HÔPITAL EUROPEEN LA ROSERAIE",
+    "accouchements": 271,
+    "tauxCesarienne": 26.2,
+    "tauxPeridurale": 75.5,
+    "tauxEpisiotomie": null
+  },
+  "930300116": {
+    "finess": "930300116",
+    "nom": "HÔPITAL PRIVÉ DE SEINE ST DENIS",
+    "accouchements": 2289,
+    "tauxCesarienne": 26.7,
+    "tauxPeridurale": 88.1,
+    "tauxEpisiotomie": 17.1
+  },
+  "930300298": {
+    "finess": "930300298",
+    "nom": "POLYCLINIQUE VAUBAN",
+    "accouchements": 294,
+    "tauxCesarienne": 22.1,
+    "tauxPeridurale": 89.5,
+    "tauxEpisiotomie": 14.4
+  },
+  "930300553": {
+    "finess": "930300553",
+    "nom": "CLINIQUE DE L'ESTREE",
+    "accouchements": 1193,
+    "tauxCesarienne": 27.7,
+    "tauxPeridurale": 87.7,
+    "tauxEpisiotomie": 12.7
+  },
+  "750000523": {
+    "finess": "750000523",
+    "nom": "GROUPEMENT HOSPITALIER PARIS SAINT-JOSEPH",
+    "accouchements": 2813,
+    "tauxCesarienne": 20.2,
+    "tauxPeridurale": 92.7,
+    "tauxEpisiotomie": 2.6
+  },
+  "750100042": {
+    "finess": "750100042",
+    "nom": "CHU SAINT LOUIS SITE LARIBOISIERE-APHP",
+    "accouchements": 2305,
+    "tauxCesarienne": 21.3,
+    "tauxPeridurale": 85.8,
+    "tauxEpisiotomie": 4.8
+  },
+  "750100109": {
+    "finess": "750100109",
+    "nom": "HÔPITAL TROUSSEAU",
+    "accouchements": 3213,
+    "tauxCesarienne": 28.4,
+    "tauxPeridurale": 95.9,
+    "tauxEpisiotomie": 8.8
+  },
+  "750100125": {
+    "finess": "750100125",
+    "nom": "GROUPEMENT HOSPITALIER PITIE-SALPETRIERE",
+    "accouchements": 2249,
+    "tauxCesarienne": 27.6,
+    "tauxPeridurale": 87.1,
+    "tauxEpisiotomie": 3.7
+  },
+  "750100166": {
+    "finess": "750100166",
+    "nom": "HÔPITAL COCHIN - ST VINCENT DE PAUL",
+    "accouchements": 4932,
+    "tauxCesarienne": 25.4,
+    "tauxPeridurale": 89.7,
+    "tauxEpisiotomie": 5.1
+  },
+  "750100208": {
+    "finess": "750100208",
+    "nom": "HÔPITAL NECKER ENFANTS MALADES",
+    "accouchements": 3067,
+    "tauxCesarienne": 29.9,
+    "tauxPeridurale": 99.3,
+    "tauxEpisiotomie": 6.3
+  },
+  "750100232": {
+    "finess": "750100232",
+    "nom": "GIH BICHAT - CLAUDE BERNARD",
+    "accouchements": 1797,
+    "tauxCesarienne": 22.6,
+    "tauxPeridurale": 89.6,
+    "tauxEpisiotomie": 12.2
+  },
+  "750100273": {
+    "finess": "750100273",
+    "nom": "HÔPITAL TENON",
+    "accouchements": 2306,
+    "tauxCesarienne": 24.6,
+    "tauxPeridurale": 91.3,
+    "tauxEpisiotomie": 12.4
+  },
+  "750150013": {
+    "finess": "750150013",
+    "nom": "HÔPITAL PIERRE ROUQUES - LES BLUETS",
+    "accouchements": 3085,
+    "tauxCesarienne": 14.7,
+    "tauxPeridurale": 80.7,
+    "tauxEpisiotomie": 5.7
+  },
+  "750150104": {
+    "finess": "750150104",
+    "nom": "INSTITUT MUTUALISTE MONTSOURIS",
+    "accouchements": 1855,
+    "tauxCesarienne": 22.3,
+    "tauxPeridurale": 93.6,
+    "tauxEpisiotomie": 10.4
+  },
+  "750150260": {
+    "finess": "750150260",
+    "nom": "HÔPITAL DES DIACONESSES",
+    "accouchements": 2316,
+    "tauxCesarienne": 17.1,
+    "tauxPeridurale": 83.2,
+    "tauxEpisiotomie": 3.8
+  },
+  "750300667": {
+    "finess": "750300667",
+    "nom": "MATERNITE SAINTE FELICITE",
+    "accouchements": 2870,
+    "tauxCesarienne": 27.7,
+    "tauxPeridurale": 94.2,
+    "tauxEpisiotomie": null
+  },
+  "750300840": {
+    "finess": "750300840",
+    "nom": "CLINIQUE DE LA MUETTE",
+    "accouchements": 945,
+    "tauxCesarienne": 55.0,
+    "tauxPeridurale": 98.1,
+    "tauxEpisiotomie": 14.4
+  },
+  "750300931": {
+    "finess": "750300931",
+    "nom": "CLINIQUE SAINTE-THERESE",
+    "accouchements": 998,
+    "tauxCesarienne": 24.0,
+    "tauxPeridurale": 97.1,
+    "tauxEpisiotomie": null
+  },
+  "750803454": {
+    "finess": "750803454",
+    "nom": "CHU ROBERT DEBRE APHP",
+    "accouchements": 2582,
+    "tauxCesarienne": 19.8,
+    "tauxPeridurale": 87.4,
+    "tauxEpisiotomie": 14.2
+  },
+  "180000010": {
+    "finess": "180000010",
+    "nom": "CH BOURGES - JACQUES COEUR",
+    "accouchements": 975,
+    "tauxCesarienne": 18.6,
+    "tauxPeridurale": 83.9,
+    "tauxEpisiotomie": 6.4
+  },
+  "180000200": {
+    "finess": "180000200",
+    "nom": "CH DE VIERZON",
+    "accouchements": 377,
+    "tauxCesarienne": 26.5,
+    "tauxPeridurale": 83.8,
+    "tauxEpisiotomie": 11.6
+  },
+  "180000283": {
+    "finess": "180000283",
+    "nom": "CH SAINT AMAND-MONTROND",
+    "accouchements": 260,
+    "tauxCesarienne": 21.9,
+    "tauxPeridurale": 83.7,
+    "tauxEpisiotomie": 9.4
+  },
+  "180004145": {
+    "finess": "180004145",
+    "nom": "HÔPITAL PRIVÉ GUILLAUME DE VARYE",
+    "accouchements": 579,
+    "tauxCesarienne": 22.6,
+    "tauxPeridurale": 84.6,
+    "tauxEpisiotomie": 3.8
+  },
+  "280000084": {
+    "finess": "280000084",
+    "nom": "CH DREUX",
+    "accouchements": 1178,
+    "tauxCesarienne": 21.3,
+    "tauxPeridurale": 83.2,
+    "tauxEpisiotomie": 11.4
+  },
+  "280504267": {
+    "finess": "280504267",
+    "nom": "CH CHARTRES LOUIS PASTEUR-LE COUDRAY",
+    "accouchements": 2285,
+    "tauxCesarienne": 20.2,
+    "tauxPeridurale": 89.3,
+    "tauxEpisiotomie": 10.6
+  },
+  "360000137": {
+    "finess": "360000137",
+    "nom": "CH CHATEAUROUX",
+    "accouchements": 1056,
+    "tauxCesarienne": 21.1,
+    "tauxPeridurale": 69.9,
+    "tauxEpisiotomie": 10.0
+  },
+  "370000531": {
+    "finess": "370000531",
+    "nom": "CH DU CHINONAIS",
+    "accouchements": 519,
+    "tauxCesarienne": 17.1,
+    "tauxPeridurale": 70.9,
+    "tauxEpisiotomie": 4.4
+  },
+  "370000861": {
+    "finess": "370000861",
+    "nom": "CHRU BRETONNEAU - TOURS",
+    "accouchements": 3559,
+    "tauxCesarienne": 24.2,
+    "tauxPeridurale": 78.1,
+    "tauxEpisiotomie": 7.3
+  },
+  "370007569": {
+    "finess": "370007569",
+    "nom": "PÔLE SANTÉ LÉONARD DE VINCI",
+    "accouchements": 1851,
+    "tauxCesarienne": 21.4,
+    "tauxPeridurale": 87.8,
+    "tauxEpisiotomie": 1.0
+  },
+  "410000020": {
+    "finess": "410000020",
+    "nom": "CH BLOIS SIMONE VEIL",
+    "accouchements": 1416,
+    "tauxCesarienne": 24.2,
+    "tauxPeridurale": 78.8,
+    "tauxEpisiotomie": 11.3
+  },
+  "410000038": {
+    "finess": "410000038",
+    "nom": "CH VENDOME - MONTOIRE",
+    "accouchements": 100,
+    "tauxCesarienne": 17.0,
+    "tauxPeridurale": 61.4,
+    "tauxEpisiotomie": null
+  },
+  "410000046": {
+    "finess": "410000046",
+    "nom": "CH ROMORANTIN-LANTHENAY",
+    "accouchements": 414,
+    "tauxCesarienne": 19.6,
+    "tauxPeridurale": 69.1,
+    "tauxEpisiotomie": 11.4
+  },
+  "410000202": {
+    "finess": "410000202",
+    "nom": "POLYCLINIQUE DE BLOIS",
+    "accouchements": 648,
+    "tauxCesarienne": 25.9,
+    "tauxPeridurale": 77.3,
+    "tauxEpisiotomie": 3.5
+  },
+  "410004998": {
+    "finess": "410004998",
+    "nom": "CLINIQUE DU SAINT COEUR",
+    "accouchements": 253,
+    "tauxCesarienne": 19.4,
+    "tauxPeridurale": 75.0,
+    "tauxEpisiotomie": null
+  },
+  "450000047": {
+    "finess": "450000047",
+    "nom": "CH DEZARNAULDS - GIEN",
+    "accouchements": 641,
+    "tauxCesarienne": 25.7,
+    "tauxPeridurale": 46.4,
+    "tauxEpisiotomie": null
+  },
+  "450000062": {
+    "finess": "450000062",
+    "nom": "CH AGGLOMERATION MONTARGOISE",
+    "accouchements": 1181,
+    "tauxCesarienne": 24.8,
+    "tauxPeridurale": 79.4,
+    "tauxEpisiotomie": 10.2
+  },
+  "450002613": {
+    "finess": "450002613",
+    "nom": "CHRU ORLEANS - HÔPITAL DE LA SOURCE",
+    "accouchements": 3393,
+    "tauxCesarienne": 18.0,
+    "tauxPeridurale": 79.1,
+    "tauxEpisiotomie": 3.5
+  },
+  "450010079": {
+    "finess": "450010079",
+    "nom": "ORELIANCE - LONGUES ALLEES",
+    "accouchements": 789,
+    "tauxCesarienne": 24.7,
+    "tauxPeridurale": 80.5,
+    "tauxEpisiotomie": 26.9
+  },
+  "210012670": {
+    "finess": "210012670",
+    "nom": "HÔPITAL PRIVÉ DIJON BOURGOGNE",
+    "accouchements": 1093,
+    "tauxCesarienne": 22.3,
+    "tauxPeridurale": 94.1,
+    "tauxEpisiotomie": 2.9
+  },
+  "210987558": {
+    "finess": "210987558",
+    "nom": "HÔPITAL LE BOCAGE CHRU DIJON",
+    "accouchements": 2969,
+    "tauxCesarienne": 18.1,
+    "tauxPeridurale": 79.3,
+    "tauxEpisiotomie": 0.6
+  },
+  "210987657": {
+    "finess": "210987657",
+    "nom": "HOSPICES CIVILS DE BEAUNE",
+    "accouchements": 664,
+    "tauxCesarienne": 16.3,
+    "tauxPeridurale": 79.1,
+    "tauxEpisiotomie": 3.1
+  },
+  "210987699": {
+    "finess": "210987699",
+    "nom": "CH ROBERT MORLEVAT",
+    "accouchements": 409,
+    "tauxCesarienne": 15.9,
+    "tauxPeridurale": 69.5,
+    "tauxEpisiotomie": null
+  },
+  "580972693": {
+    "finess": "580972693",
+    "nom": "HÔPITAL PIERRE BEREGOVOY",
+    "accouchements": 1064,
+    "tauxCesarienne": 22.0,
+    "tauxPeridurale": 83.3,
+    "tauxEpisiotomie": 4.8
+  },
+  "710010067": {
+    "finess": "710010067",
+    "nom": "CH DU PAYS CHAROLAIS BRIONNAIS",
+    "accouchements": 559,
+    "tauxCesarienne": 15.6,
+    "tauxPeridurale": 81.6,
+    "tauxEpisiotomie": 3.6
+  },
+  "710978263": {
+    "finess": "710978263",
+    "nom": "CH WILLIAM MOREY CHALON SUR SAONE",
+    "accouchements": 1563,
+    "tauxCesarienne": 24.2,
+    "tauxPeridurale": 81.9,
+    "tauxEpisiotomie": 3.1
+  },
+  "710978289": {
+    "finess": "710978289",
+    "nom": "CH LES CHANAUX MACON",
+    "accouchements": 1229,
+    "tauxCesarienne": 15.2,
+    "tauxPeridurale": 84.6,
+    "tauxEpisiotomie": 2.2
+  },
+  "710978347": {
+    "finess": "710978347",
+    "nom": "HOTEL-DIEU DU CREUSOT",
+    "accouchements": 564,
+    "tauxCesarienne": 22.9,
+    "tauxPeridurale": 79.5,
+    "tauxEpisiotomie": null
+  },
+  "890975527": {
+    "finess": "890975527",
+    "nom": "CH AUXERRE",
+    "accouchements": 1618,
+    "tauxCesarienne": 10.1,
+    "tauxPeridurale": 87.6,
+    "tauxEpisiotomie": 1.9
+  },
+  "890975550": {
+    "finess": "890975550",
+    "nom": "CH SENS",
+    "accouchements": 1039,
+    "tauxCesarienne": 26.9,
+    "tauxPeridurale": 86.8,
+    "tauxEpisiotomie": 5.7
+  },
+  "250000700": {
+    "finess": "250000700",
+    "nom": "CHIC HC SITE RIVES DU DOUBS PONTARLIER",
+    "accouchements": 1025,
+    "tauxCesarienne": 12.9,
+    "tauxPeridurale": 80.0,
+    "tauxEpisiotomie": null
+  },
+  "250006954": {
+    "finess": "250006954",
+    "nom": "CHU JEAN MINJOZ BESANCON",
+    "accouchements": 2636,
+    "tauxCesarienne": 13.0,
+    "tauxPeridurale": 84.7,
+    "tauxEpisiotomie": 0.6
+  },
+  "250011848": {
+    "finess": "250011848",
+    "nom": "POLYCLINIQUE DE FRANCHE COMTE",
+    "accouchements": 816,
+    "tauxCesarienne": 16.2,
+    "tauxPeridurale": 82.5,
+    "tauxEpisiotomie": null
+  },
+  "700000029": {
+    "finess": "700000029",
+    "nom": "GH HAUTE SAONE SITE VESOUL",
+    "accouchements": 921,
+    "tauxCesarienne": 12.7,
+    "tauxPeridurale": 78.0,
+    "tauxEpisiotomie": 1.7
+  },
+  "390000040": {
+    "finess": "390000040",
+    "nom": "CH LONS",
+    "accouchements": 961,
+    "tauxCesarienne": 12.3,
+    "tauxPeridurale": 73.8,
+    "tauxEpisiotomie": 1.8
+  },
+  "390000222": {
+    "finess": "390000222",
+    "nom": "CH LOUIS PASTEUR DOLE",
+    "accouchements": 770,
+    "tauxCesarienne": 15.5,
+    "tauxPeridurale": 80.2,
+    "tauxEpisiotomie": 2.8
+  },
+  "900003039": {
+    "finess": "900003039",
+    "nom": "HNFC SITE TREVENANS",
+    "accouchements": 2657,
+    "tauxCesarienne": 16.2,
+    "tauxPeridurale": 63.4,
+    "tauxEpisiotomie": 0.9
+  },
+  "760000158": {
+    "finess": "760000158",
+    "nom": "HÔPITAL CHARLES NICOLLE CHU ROUEN",
+    "accouchements": 2547,
+    "tauxCesarienne": 25.6,
+    "tauxPeridurale": 83.3,
+    "tauxEpisiotomie": 10.9
+  },
+  "760000182": {
+    "finess": "760000182",
+    "nom": "CH DU BELVEDERE MONT-SAINT-AIGNAN",
+    "accouchements": 2681,
+    "tauxCesarienne": 14.6,
+    "tauxPeridurale": 84.1,
+    "tauxEpisiotomie": 10.1
+  },
+  "760000463": {
+    "finess": "760000463",
+    "nom": "CH LES FEUGRAIS CHI ELBEUF",
+    "accouchements": 1542,
+    "tauxCesarienne": 14.9,
+    "tauxPeridurale": 81.9,
+    "tauxEpisiotomie": 4.3
+  },
+  "760025312": {
+    "finess": "760025312",
+    "nom": "CLINIQUE MATHILDE",
+    "accouchements": 1988,
+    "tauxCesarienne": 19.0,
+    "tauxPeridurale": 85.4,
+    "tauxEpisiotomie": 3.8
+  },
+  "760000018": {
+    "finess": "760000018",
+    "nom": "CH DIEPPE",
+    "accouchements": 991,
+    "tauxCesarienne": 18.7,
+    "tauxPeridurale": 88.0,
+    "tauxEpisiotomie": 12.3
+  },
+  "760000364": {
+    "finess": "760000364",
+    "nom": "CHIC DU PAYS DES HAUTES FALAISES FECAMP",
+    "accouchements": 351,
+    "tauxCesarienne": 22.2,
+    "tauxPeridurale": 82.8,
+    "tauxEpisiotomie": 16.1
+  },
+  "760000372": {
+    "finess": "760000372",
+    "nom": "CH LILLEBONNE CHI CAUX VALLEE DE SEINE",
+    "accouchements": 548,
+    "tauxCesarienne": 17.9,
+    "tauxPeridurale": 76.0,
+    "tauxEpisiotomie": 12.0
+  },
+  "760021329": {
+    "finess": "760021329",
+    "nom": "HÔPITAL PRIVÉ DE L'ESTUAIRE",
+    "accouchements": 645,
+    "tauxCesarienne": 16.0,
+    "tauxPeridurale": 78.4,
+    "tauxEpisiotomie": 3.7
+  },
+  "760805770": {
+    "finess": "760805770",
+    "nom": "HÔPITAL JACQUES MONOD CH LE HAVRE",
+    "accouchements": 2767,
+    "tauxCesarienne": 21.9,
+    "tauxPeridurale": 81.9,
+    "tauxEpisiotomie": 3.3
+  },
+  "270000359": {
+    "finess": "270000359",
+    "nom": "CH EVREUX CH EURE-SEINE",
+    "accouchements": 1971,
+    "tauxCesarienne": 20.6,
+    "tauxPeridurale": 80.7,
+    "tauxEpisiotomie": 7.7
+  },
+  "270000367": {
+    "finess": "270000367",
+    "nom": "CH GISORS",
+    "accouchements": 390,
+    "tauxCesarienne": 24.1,
+    "tauxPeridurale": 87.5,
+    "tauxEpisiotomie": 9.5
+  },
+  "270000458": {
+    "finess": "270000458",
+    "nom": "CH VERNON CH EURE-SEINE",
+    "accouchements": 667,
+    "tauxCesarienne": 17.7,
+    "tauxPeridurale": 77.4,
+    "tauxEpisiotomie": 8.4
+  },
+  "140000027": {
+    "finess": "140000027",
+    "nom": "CH DE LISIEUX",
+    "accouchements": 1262,
+    "tauxCesarienne": 22.2,
+    "tauxPeridurale": 74.5,
+    "tauxEpisiotomie": 5.4
+  },
+  "140000209": {
+    "finess": "140000209",
+    "nom": "CHU COTE DE NACRE - CAEN",
+    "accouchements": 3168,
+    "tauxCesarienne": 22.3,
+    "tauxPeridurale": 82.4,
+    "tauxEpisiotomie": 2.3
+  },
+  "140016759": {
+    "finess": "140016759",
+    "nom": "POLYCLINIQUE DU PARC",
+    "accouchements": 1449,
+    "tauxCesarienne": 23.7,
+    "tauxPeridurale": 90.5,
+    "tauxEpisiotomie": 7.4
+  },
+  "140024886": {
+    "finess": "140024886",
+    "nom": "CH AUNAY-BAYEUX",
+    "accouchements": 396,
+    "tauxCesarienne": 23.0,
+    "tauxPeridurale": 68.5,
+    "tauxEpisiotomie": 7.5
+  },
+  "500000021": {
+    "finess": "500000021",
+    "nom": "CHAG - SITE AVRANCHES",
+    "accouchements": 993,
+    "tauxCesarienne": 18.8,
+    "tauxPeridurale": 80.5,
+    "tauxEpisiotomie": 5.8
+  },
+  "500000187": {
+    "finess": "500000187",
+    "nom": "CHPC - SITE CHERBOURG",
+    "accouchements": 1528,
+    "tauxCesarienne": 17.9,
+    "tauxPeridurale": 88.8,
+    "tauxEpisiotomie": 6.1
+  },
+  "500000450": {
+    "finess": "500000450",
+    "nom": "CH MEMORIAL - SAINT-LO",
+    "accouchements": 1397,
+    "tauxCesarienne": 19.9,
+    "tauxPeridurale": 74.3,
+    "tauxEpisiotomie": 4.0
+  },
+  "610000044": {
+    "finess": "610000044",
+    "nom": "CH DE L'AIGLE",
+    "accouchements": 319,
+    "tauxCesarienne": 27.9,
+    "tauxPeridurale": 81.7,
+    "tauxEpisiotomie": 12.6
+  },
+  "610000051": {
+    "finess": "610000051",
+    "nom": "CHICAM - SITE ALENCON",
+    "accouchements": 826,
+    "tauxCesarienne": 23.8,
+    "tauxPeridurale": null,
+    "tauxEpisiotomie": 2.5
+  },
+  "610000069": {
+    "finess": "610000069",
+    "nom": "CH D'ARGENTAN",
+    "accouchements": 587,
+    "tauxCesarienne": 14.8,
+    "tauxPeridurale": 74.6,
+    "tauxEpisiotomie": 10.4
+  },
+  "610000119": {
+    "finess": "610000119",
+    "nom": "CH JACQUES MONOD - FLERS",
+    "accouchements": 696,
+    "tauxCesarienne": 25.3,
+    "tauxPeridurale": 77.1,
+    "tauxEpisiotomie": 4.2
+  },
+  "020000162": {
+    "finess": "020000162",
+    "nom": "CH SAINT-QUENTIN",
+    "accouchements": 1602,
+    "tauxCesarienne": 20.3,
+    "tauxPeridurale": 66.2,
+    "tauxEpisiotomie": 4.1
+  },
+  "020000394": {
+    "finess": "020000394",
+    "nom": "CH LAON",
+    "accouchements": 759,
+    "tauxCesarienne": 23.1,
+    "tauxPeridurale": 30.8,
+    "tauxEpisiotomie": 1.9
+  },
+  "020000519": {
+    "finess": "020000519",
+    "nom": "CH SOISSONS",
+    "accouchements": 917,
+    "tauxCesarienne": 18.8,
+    "tauxPeridurale": 86.3,
+    "tauxEpisiotomie": 15.8
+  },
+  "020000535": {
+    "finess": "020000535",
+    "nom": "CH CHAUNY",
+    "accouchements": 492,
+    "tauxCesarienne": 23.2,
+    "tauxPeridurale": 70.1,
+    "tauxEpisiotomie": 6.3
+  },
+  "020001061": {
+    "finess": "020001061",
+    "nom": "CH CHÂTEAU-THIERRY",
+    "accouchements": 522,
+    "tauxCesarienne": 24.1,
+    "tauxPeridurale": 79.0,
+    "tauxEpisiotomie": 9.3
+  },
+  "590000428": {
+    "finess": "590000428",
+    "nom": "CH CAMBRAI",
+    "accouchements": 507,
+    "tauxCesarienne": 18.9,
+    "tauxPeridurale": 78.3,
+    "tauxEpisiotomie": 16.1
+  },
+  "590000436": {
+    "finess": "590000436",
+    "nom": "CH LE CATEAU",
+    "accouchements": 342,
+    "tauxCesarienne": 18.7,
+    "tauxPeridurale": 75.5,
+    "tauxEpisiotomie": 5.0
+  },
+  "590000469": {
+    "finess": "590000469",
+    "nom": "CH FOURMIES",
+    "accouchements": 534,
+    "tauxCesarienne": 16.7,
+    "tauxPeridurale": 50.8,
+    "tauxEpisiotomie": 5.2
+  },
+  "590000535": {
+    "finess": "590000535",
+    "nom": "CH DE MAUBEUGE MCO",
+    "accouchements": 1081,
+    "tauxCesarienne": 23.5,
+    "tauxPeridurale": 69.5,
+    "tauxEpisiotomie": 5.6
+  },
+  "590000592": {
+    "finess": "590000592",
+    "nom": "CH DENAIN",
+    "accouchements": 839,
+    "tauxCesarienne": 20.7,
+    "tauxPeridurale": 84.2,
+    "tauxEpisiotomie": 2.0
+  },
+  "590000618": {
+    "finess": "590000618",
+    "nom": "CH VALENCIENNES",
+    "accouchements": 3179,
+    "tauxCesarienne": 21.9,
+    "tauxPeridurale": 83.5,
+    "tauxEpisiotomie": 1.5
+  },
+  "590001004": {
+    "finess": "590001004",
+    "nom": "CH DOUAI DECHY",
+    "accouchements": 1497,
+    "tauxCesarienne": 18.2,
+    "tauxPeridurale": 72.2,
+    "tauxEpisiotomie": 3.2
+  },
+  "590052056": {
+    "finess": "590052056",
+    "nom": "GCS GHICL CLINIQUE STE MARIE",
+    "accouchements": 549,
+    "tauxCesarienne": 24.0,
+    "tauxPeridurale": 86.1,
+    "tauxEpisiotomie": 7.9
+  },
+  "590782298": {
+    "finess": "590782298",
+    "nom": "CLINIQUE DU PARC",
+    "accouchements": 820,
+    "tauxCesarienne": 33.2,
+    "tauxPeridurale": 82.8,
+    "tauxEpisiotomie": null
+  },
+  "590816310": {
+    "finess": "590816310",
+    "nom": "CLINIQUE ST AME",
+    "accouchements": 902,
+    "tauxCesarienne": 23.3,
+    "tauxPeridurale": 84.7,
+    "tauxEpisiotomie": 9.0
+  },
+  "590000121": {
+    "finess": "590000121",
+    "nom": "CH SECLIN",
+    "accouchements": 1825,
+    "tauxCesarienne": 20.3,
+    "tauxPeridurale": 87.6,
+    "tauxEpisiotomie": 3.2
+  },
+  "590000337": {
+    "finess": "590000337",
+    "nom": "CH DUNKERQUE",
+    "accouchements": 1770,
+    "tauxCesarienne": 19.7,
+    "tauxPeridurale": 84.7,
+    "tauxEpisiotomie": 5.7
+  },
+  "590000758": {
+    "finess": "590000758",
+    "nom": "CH ARMENTIERES",
+    "accouchements": 1042,
+    "tauxCesarienne": 16.0,
+    "tauxPeridurale": 76.1,
+    "tauxEpisiotomie": 2.4
+  },
+  "590000774": {
+    "finess": "590000774",
+    "nom": "CH HAZEBROUCK",
+    "accouchements": 815,
+    "tauxCesarienne": 25.6,
+    "tauxPeridurale": 77.2,
+    "tauxEpisiotomie": 4.8
+  },
+  "590006607": {
+    "finess": "590006607",
+    "nom": "HÔPITAL JEANNE DE FLANDRE CHU LILLE",
+    "accouchements": 4765,
+    "tauxCesarienne": 21.4,
+    "tauxPeridurale": 45.9,
+    "tauxEpisiotomie": 0.9
+  },
+  "590780268": {
+    "finess": "590780268",
+    "nom": "POLYCLINIQUE DU BOIS",
+    "accouchements": 1297,
+    "tauxCesarienne": 26.4,
+    "tauxPeridurale": 91.0,
+    "tauxEpisiotomie": 7.5
+  },
+  "590782553": {
+    "finess": "590782553",
+    "nom": "HÔPITAL PRIVÉ DE VILLENEUVE D'ASCQ",
+    "accouchements": 1368,
+    "tauxCesarienne": 22.3,
+    "tauxPeridurale": 87.0,
+    "tauxEpisiotomie": 1.2
+  },
+  "590797353": {
+    "finess": "590797353",
+    "nom": "GCS GHICL HÔPITAL SAINT VINCENT",
+    "accouchements": 1819,
+    "tauxCesarienne": 19.6,
+    "tauxPeridurale": 85.4,
+    "tauxEpisiotomie": 8.4
+  },
+  "590801106": {
+    "finess": "590801106",
+    "nom": "HÔPITAL VICTOR PROVO",
+    "accouchements": 2934,
+    "tauxCesarienne": 20.0,
+    "tauxPeridurale": 89.2,
+    "tauxEpisiotomie": 1.8
+  },
+  "590804696": {
+    "finess": "590804696",
+    "nom": "CH DE TOURCOING",
+    "accouchements": 1438,
+    "tauxCesarienne": 17.3,
+    "tauxPeridurale": 77.1,
+    "tauxEpisiotomie": 2.0
+  },
+  "600000053": {
+    "finess": "600000053",
+    "nom": "CH GHPSO SENLIS",
+    "accouchements": 2467,
+    "tauxCesarienne": 25.0,
+    "tauxPeridurale": 78.1,
+    "tauxEpisiotomie": 6.7
+  },
+  "600000194": {
+    "finess": "600000194",
+    "nom": "CH BEAUVAIS",
+    "accouchements": 1907,
+    "tauxCesarienne": 19.3,
+    "tauxPeridurale": 77.1,
+    "tauxEpisiotomie": 4.0
+  },
+  "600100754": {
+    "finess": "600100754",
+    "nom": "POLYCLINIQUE SAINT-COME SA",
+    "accouchements": 947,
+    "tauxCesarienne": 15.1,
+    "tauxPeridurale": 81.6,
+    "tauxEpisiotomie": null
+  },
+  "600113476": {
+    "finess": "600113476",
+    "nom": "CH CHICN COMPIÈGNE",
+    "accouchements": 1523,
+    "tauxCesarienne": 23.6,
+    "tauxPeridurale": 83.8,
+    "tauxEpisiotomie": 7.0
+  },
+  "620000034": {
+    "finess": "620000034",
+    "nom": "CH ARRAS",
+    "accouchements": 2235,
+    "tauxCesarienne": 25.5,
+    "tauxPeridurale": 87.3,
+    "tauxEpisiotomie": 3.2
+  },
+  "620000224": {
+    "finess": "620000224",
+    "nom": "CH BETHUNE",
+    "accouchements": 973,
+    "tauxCesarienne": 24.5,
+    "tauxPeridurale": 89.4,
+    "tauxEpisiotomie": 10.9
+  },
+  "620000257": {
+    "finess": "620000257",
+    "nom": "CH LENS",
+    "accouchements": 2269,
+    "tauxCesarienne": 21.9,
+    "tauxPeridurale": 87.7,
+    "tauxEpisiotomie": 2.5
+  },
+  "620000323": {
+    "finess": "620000323",
+    "nom": "CH CALAIS",
+    "accouchements": 2007,
+    "tauxCesarienne": 14.6,
+    "tauxPeridurale": 86.7,
+    "tauxEpisiotomie": 2.5
+  },
+  "620000349": {
+    "finess": "620000349",
+    "nom": "CH REGION DE ST OMER",
+    "accouchements": 1056,
+    "tauxCesarienne": 23.2,
+    "tauxPeridurale": 86.3,
+    "tauxEpisiotomie": 2.8
+  },
+  "620000653": {
+    "finess": "620000653",
+    "nom": "CH BOULOGNE-SUR-MER",
+    "accouchements": 1006,
+    "tauxCesarienne": 19.0,
+    "tauxPeridurale": 78.4,
+    "tauxEpisiotomie": 6.6
+  },
+  "620003202": {
+    "finess": "620003202",
+    "nom": "CH ARRONDISSEMENT DE MONTREUIL",
+    "accouchements": 663,
+    "tauxCesarienne": 25.9,
+    "tauxPeridurale": 87.8,
+    "tauxEpisiotomie": 12.8
+  },
+  "620025346": {
+    "finess": "620025346",
+    "nom": "POLYCLINIQUE DE DIVION",
+    "accouchements": 945,
+    "tauxCesarienne": 16.3,
+    "tauxPeridurale": 82.9,
+    "tauxEpisiotomie": 4.4
+  },
+  "620100099": {
+    "finess": "620100099",
+    "nom": "HÔPITAL PRIVÉ ARRAS LES BONNETTES",
+    "accouchements": 606,
+    "tauxCesarienne": 28.2,
+    "tauxPeridurale": 87.4,
+    "tauxEpisiotomie": null
+  },
+  "620118513": {
+    "finess": "620118513",
+    "nom": "CENTRE MÉDICO CHIRURGICAL ET OBSTÉTRICAL COTE D'OPALE",
+    "accouchements": 648,
+    "tauxCesarienne": 23.5,
+    "tauxPeridurale": 88.5,
+    "tauxEpisiotomie": null
+  },
+  "800000143": {
+    "finess": "800000143",
+    "nom": "CH ABBEVILLE",
+    "accouchements": 799,
+    "tauxCesarienne": 23.3,
+    "tauxPeridurale": 83.0,
+    "tauxEpisiotomie": 12.2
+  },
+  "800000432": {
+    "finess": "800000432",
+    "nom": "CH PÉRONNE",
+    "accouchements": 112,
+    "tauxCesarienne": 12.5,
+    "tauxPeridurale": 81.6,
+    "tauxEpisiotomie": 17.3
+  },
+  "800006124": {
+    "finess": "800006124",
+    "nom": "CHU AMIENS SUD",
+    "accouchements": 2408,
+    "tauxCesarienne": 23.2,
+    "tauxPeridurale": 85.0,
+    "tauxEpisiotomie": 9.8
+  },
+  "800009920": {
+    "finess": "800009920",
+    "nom": "SA CLINIQUE VICTOR PAUCHET",
+    "accouchements": 1976,
+    "tauxCesarienne": 21.7,
+    "tauxPeridurale": 87.7,
+    "tauxEpisiotomie": 8.5
+  },
+  "540000015": {
+    "finess": "540000015",
+    "nom": "CHRU NANCY - MATERNITE",
+    "accouchements": 2808,
+    "tauxCesarienne": 20.0,
+    "tauxPeridurale": 89.8,
+    "tauxEpisiotomie": null
+  },
+  "540000023": {
+    "finess": "540000023",
+    "nom": "CH SAINT CHARLES TOUL",
+    "accouchements": 489,
+    "tauxCesarienne": 13.7,
+    "tauxPeridurale": 75.1,
+    "tauxEpisiotomie": null
+  },
+  "540000155": {
+    "finess": "540000155",
+    "nom": "CH DE LUNEVILLE",
+    "accouchements": 494,
+    "tauxCesarienne": 15.8,
+    "tauxPeridurale": 81.5,
+    "tauxEpisiotomie": 7.9
+  },
+  "540001070": {
+    "finess": "540001070",
+    "nom": "CH DE BRIEY - HÔPITAL MAILLOT",
+    "accouchements": 512,
+    "tauxCesarienne": 15.8,
+    "tauxPeridurale": 78.4,
+    "tauxEpisiotomie": null
+  },
+  "540001096": {
+    "finess": "540001096",
+    "nom": "CH DE MT ST MARTIN",
+    "accouchements": 346,
+    "tauxCesarienne": 28.0,
+    "tauxPeridurale": 73.1,
+    "tauxEpisiotomie": 15.7
+  },
+  "540013224": {
+    "finess": "540013224",
+    "nom": "POLYCLINIQUE MAJORELLE",
+    "accouchements": 1654,
+    "tauxCesarienne": 23.3,
+    "tauxPeridurale": 94.5,
+    "tauxEpisiotomie": 7.3
+  },
+  "550000012": {
+    "finess": "550000012",
+    "nom": "CH VERDUN/ST MIHIEL-HOP ST NICOLAS",
+    "accouchements": 736,
+    "tauxCesarienne": 18.6,
+    "tauxPeridurale": 66.3,
+    "tauxEpisiotomie": 9.3
+  },
+  "570000059": {
+    "finess": "570000059",
+    "nom": "CH MARIE-MADELEINE DE FORBACH",
+    "accouchements": 880,
+    "tauxCesarienne": 24.8,
+    "tauxPeridurale": 71.9,
+    "tauxEpisiotomie": 5.1
+  },
+  "570000083": {
+    "finess": "570000083",
+    "nom": "CLINIQUE SAINT NABOR",
+    "accouchements": 743,
+    "tauxCesarienne": 25.7,
+    "tauxPeridurale": 87.5,
+    "tauxEpisiotomie": 4.0
+  },
+  "570000117": {
+    "finess": "570000117",
+    "nom": "CH SAINT-NICOLAS DE SARREBOURG",
+    "accouchements": 250,
+    "tauxCesarienne": 26.4,
+    "tauxPeridurale": 71.2,
+    "tauxEpisiotomie": 10.9
+  },
+  "570000349": {
+    "finess": "570000349",
+    "nom": "HÔPITAL BEL AIR DE THIONVILLE - CHR",
+    "accouchements": 2179,
+    "tauxCesarienne": 22.3,
+    "tauxPeridurale": 86.4,
+    "tauxEpisiotomie": 1.7
+  },
+  "570000646": {
+    "finess": "570000646",
+    "nom": "HÔPITAL CLINIQUE CLAUDE BERNARD",
+    "accouchements": 1152,
+    "tauxCesarienne": 26.6,
+    "tauxPeridurale": 83.3,
+    "tauxEpisiotomie": 4.8
+  },
+  "570000901": {
+    "finess": "570000901",
+    "nom": "HÔPITAL ROBERT PAX DE SARREGUEMINES",
+    "accouchements": 398,
+    "tauxCesarienne": 17.6,
+    "tauxPeridurale": 64.0,
+    "tauxEpisiotomie": 14.9
+  },
+  "570026682": {
+    "finess": "570026682",
+    "nom": "HÔPITAL DE MERCY - CHR METZ THIONVILLE",
+    "accouchements": 2803,
+    "tauxCesarienne": 20.7,
+    "tauxPeridurale": 86.5,
+    "tauxEpisiotomie": 4.4
+  },
+  "880000021": {
+    "finess": "880000021",
+    "nom": "CHIC E.DURKHEIM - PLATEAU DE LA JUSTICE",
+    "accouchements": 1182,
+    "tauxCesarienne": 19.0,
+    "tauxPeridurale": 80.8,
+    "tauxEpisiotomie": 7.7
+  },
+  "880000047": {
+    "finess": "880000047",
+    "nom": "CHIC HMV - SITE SAINT DIE DES VOSGES",
+    "accouchements": 499,
+    "tauxCesarienne": 20.6,
+    "tauxPeridurale": 64.9,
+    "tauxEpisiotomie": 4.3
+  },
+  "880000054": {
+    "finess": "880000054",
+    "nom": "CHIC L'OUEST VOSGIEN SITE NEUFCHATEAU",
+    "accouchements": 216,
+    "tauxCesarienne": 11.6,
+    "tauxPeridurale": 74.9,
+    "tauxEpisiotomie": 13.1
+  },
+  "880000062": {
+    "finess": "880000062",
+    "nom": "CH DE REMIREMONT",
+    "accouchements": 554,
+    "tauxCesarienne": 20.8,
+    "tauxPeridurale": 64.9,
+    "tauxEpisiotomie": 7.3
+  },
+  "670000157": {
+    "finess": "670000157",
+    "nom": "CH DE HAGUENAU",
+    "accouchements": 1224,
+    "tauxCesarienne": 19.8,
+    "tauxPeridurale": 77.6,
+    "tauxEpisiotomie": 2.4
+  },
+  "670000165": {
+    "finess": "670000165",
+    "nom": "CH SAINTE-CATHERINE DE SAVERNE",
+    "accouchements": 712,
+    "tauxCesarienne": 20.2,
+    "tauxPeridurale": 89.4,
+    "tauxEpisiotomie": 3.5
+  },
+  "670000272": {
+    "finess": "670000272",
+    "nom": "CHIC DE LA LAUTER",
+    "accouchements": 295,
+    "tauxCesarienne": 19.3,
+    "tauxPeridurale": 55.9,
+    "tauxEpisiotomie": 8.4
+  },
+  "670018068": {
+    "finess": "670018068",
+    "nom": "CLINIQUE RHENA GCS",
+    "accouchements": 883,
+    "tauxCesarienne": 22.2,
+    "tauxPeridurale": 71.5,
+    "tauxEpisiotomie": 4.5
+  },
+  "670780113": {
+    "finess": "670780113",
+    "nom": "CENTRE MÉDICO CHIRURGICAL ET OBSTÉTRICAL",
+    "accouchements": 2900,
+    "tauxCesarienne": 20.3,
+    "tauxPeridurale": 48.6,
+    "tauxEpisiotomie": 0.7
+  },
+  "670780212": {
+    "finess": "670780212",
+    "nom": "CLINIQUE SAINTE-ANNE - GHSV",
+    "accouchements": 1516,
+    "tauxCesarienne": 23.9,
+    "tauxPeridurale": 85.2,
+    "tauxEpisiotomie": 2.2
+  },
+  "670783273": {
+    "finess": "670783273",
+    "nom": "HÔPITAL DE HAUTEPIERRE",
+    "accouchements": 2673,
+    "tauxCesarienne": 29.2,
+    "tauxPeridurale": 13.4,
+    "tauxEpisiotomie": 1.4
+  },
+  "670000397": {
+    "finess": "670000397",
+    "nom": "CH DE SELESTAT",
+    "accouchements": 722,
+    "tauxCesarienne": 18.6,
+    "tauxPeridurale": null,
+    "tauxEpisiotomie": 3.9
+  },
+  "680000684": {
+    "finess": "680000684",
+    "nom": "HÔPITAL LOUIS PASTEUR",
+    "accouchements": 1833,
+    "tauxCesarienne": 23.0,
+    "tauxPeridurale": 73.7,
+    "tauxEpisiotomie": 2.6
+  },
+  "680001195": {
+    "finess": "680001195",
+    "nom": "HÔPITAL ALBERT SCHWEITZER",
+    "accouchements": 517,
+    "tauxCesarienne": 21.7,
+    "tauxPeridurale": 64.2,
+    "tauxEpisiotomie": 8.9
+  },
+  "680000320": {
+    "finess": "680000320",
+    "nom": "CLINIQUE DIACONAT FONDERIE",
+    "accouchements": 1092,
+    "tauxCesarienne": 28.2,
+    "tauxPeridurale": 81.0,
+    "tauxEpisiotomie": 5.2
+  },
+  "680004546": {
+    "finess": "680004546",
+    "nom": "HÔPITAL EMILE MULLER",
+    "accouchements": 3299,
+    "tauxCesarienne": 22.9,
+    "tauxPeridurale": 70.8,
+    "tauxEpisiotomie": 1.4
+  },
+  "080000110": {
+    "finess": "080000110",
+    "nom": "CH DE SEDAN",
+    "accouchements": 108,
+    "tauxCesarienne": 26.9,
+    "tauxPeridurale": 81.0,
+    "tauxEpisiotomie": 15.2
+  },
+  "080000425": {
+    "finess": "080000425",
+    "nom": "CH CHARLEVILLE - HÔPITAL MANCHESTER",
+    "accouchements": 1557,
+    "tauxCesarienne": 19.8,
+    "tauxPeridurale": 83.7,
+    "tauxEpisiotomie": 7.1
+  },
+  "510000169": {
+    "finess": "510000169",
+    "nom": "CH LEON BOURGEOIS",
+    "accouchements": 738,
+    "tauxCesarienne": 20.3,
+    "tauxPeridurale": 69.6,
+    "tauxEpisiotomie": 2.6
+  },
+  "510000235": {
+    "finess": "510000235",
+    "nom": "CH D'EPERNAY",
+    "accouchements": 548,
+    "tauxCesarienne": 21.5,
+    "tauxPeridurale": 76.7,
+    "tauxEpisiotomie": 5.1
+  },
+  "510004302": {
+    "finess": "510004302",
+    "nom": "HÔPITAL MAISON BLANCHE CHU REIMS",
+    "accouchements": 2176,
+    "tauxCesarienne": 24.5,
+    "tauxPeridurale": 84.3,
+    "tauxEpisiotomie": 3.3
+  },
+  "510024979": {
+    "finess": "510024979",
+    "nom": "POLYCLINIQUE DE BEZANNES",
+    "accouchements": 2353,
+    "tauxCesarienne": 24.1,
+    "tauxPeridurale": 91.4,
+    "tauxEpisiotomie": 2.2
+  },
+  "100000090": {
+    "finess": "100000090",
+    "nom": "CH DE TROYES",
+    "accouchements": 2255,
+    "tauxCesarienne": 23.0,
+    "tauxPeridurale": 81.1,
+    "tauxEpisiotomie": 3.2
+  },
+  "100000199": {
+    "finess": "100000199",
+    "nom": "CH DE ROMILLY/SEINE",
+    "accouchements": 343,
+    "tauxCesarienne": 19.8,
+    "tauxPeridurale": 84.7,
+    "tauxEpisiotomie": null
+  },
+  "520000027": {
+    "finess": "520000027",
+    "nom": "CH DE CHAUMONT",
+    "accouchements": 479,
+    "tauxCesarienne": 22.1,
+    "tauxPeridurale": 58.2,
+    "tauxEpisiotomie": null
+  },
+  "520000068": {
+    "finess": "520000068",
+    "nom": "CH GENEVIEVE DE GAULLE ANTHONIOZ",
+    "accouchements": 1073,
+    "tauxCesarienne": 25.1,
+    "tauxPeridurale": 83.0,
+    "tauxEpisiotomie": 1.6
+  },
+  "440000016": {
+    "finess": "440000016",
+    "nom": "CH DE SAINT NAZAIRE",
+    "accouchements": 2349,
+    "tauxCesarienne": 17.1,
+    "tauxPeridurale": 78.8,
+    "tauxEpisiotomie": 4.4
+  },
+  "440000271": {
+    "finess": "440000271",
+    "nom": "CHU DE NANTES SITE HOTEL DIEU HME",
+    "accouchements": 3962,
+    "tauxCesarienne": 23.5,
+    "tauxPeridurale": 75.7,
+    "tauxEpisiotomie": 3.6
+  },
+  "440000396": {
+    "finess": "440000396",
+    "nom": "CH ERDRE ET LOIRE",
+    "accouchements": 505,
+    "tauxCesarienne": 16.2,
+    "tauxPeridurale": 69.5,
+    "tauxEpisiotomie": 5.0
+  },
+  "440000412": {
+    "finess": "440000412",
+    "nom": "CLINIQUE BRETECHE VIAUD",
+    "accouchements": 1169,
+    "tauxCesarienne": 23.2,
+    "tauxPeridurale": 84.3,
+    "tauxEpisiotomie": 3.2
+  },
+  "440000503": {
+    "finess": "440000503",
+    "nom": "CH CNP SITE CHATEAUBRIANT",
+    "accouchements": 501,
+    "tauxCesarienne": 16.8,
+    "tauxPeridurale": 81.5,
+    "tauxEpisiotomie": 7.0
+  },
+  "440029338": {
+    "finess": "440029338",
+    "nom": "CLINIQUE MUTUALISTE JULES VERNE",
+    "accouchements": 3132,
+    "tauxCesarienne": 17.1,
+    "tauxPeridurale": 84.9,
+    "tauxEpisiotomie": 5.5
+  },
+  "440033819": {
+    "finess": "440033819",
+    "nom": "SANTÉ ATLANTIQUE",
+    "accouchements": 3438,
+    "tauxCesarienne": 23.5,
+    "tauxPeridurale": 92.6,
+    "tauxEpisiotomie": 1.8
+  },
+  "490000049": {
+    "finess": "490000049",
+    "nom": "CHR ANGERS SITE LARREY",
+    "accouchements": 3714,
+    "tauxCesarienne": 21.6,
+    "tauxPeridurale": 77.9,
+    "tauxEpisiotomie": 7.3
+  },
+  "490000635": {
+    "finess": "490000635",
+    "nom": "CH DE CHOLET",
+    "accouchements": 1902,
+    "tauxCesarienne": 15.2,
+    "tauxPeridurale": 77.7,
+    "tauxEpisiotomie": 9.6
+  },
+  "490001765": {
+    "finess": "490001765",
+    "nom": "CH DE SAUMUR",
+    "accouchements": 1006,
+    "tauxCesarienne": 17.6,
+    "tauxPeridurale": 29.6,
+    "tauxEpisiotomie": 5.5
+  },
+  "490002037": {
+    "finess": "490002037",
+    "nom": "POLYCLINIQUE DU PARC",
+    "accouchements": 363,
+    "tauxCesarienne": 17.1,
+    "tauxPeridurale": 76.1,
+    "tauxEpisiotomie": null
+  },
+  "490014909": {
+    "finess": "490014909",
+    "nom": "CLINIQUE DE L'ANJOU",
+    "accouchements": 1634,
+    "tauxCesarienne": 23.4,
+    "tauxPeridurale": 82.7,
+    "tauxEpisiotomie": 3.8
+  },
+  "530000017": {
+    "finess": "530000017",
+    "nom": "CH HAUT ANJOU SITE CHATEAU GONTIER",
+    "accouchements": 845,
+    "tauxCesarienne": 18.5,
+    "tauxPeridurale": 80.0,
+    "tauxEpisiotomie": 8.9
+  },
+  "530000173": {
+    "finess": "530000173",
+    "nom": "CH DU NORD MAYENNE",
+    "accouchements": 563,
+    "tauxCesarienne": 19.0,
+    "tauxPeridurale": 73.5,
+    "tauxEpisiotomie": 4.2
+  },
+  "530000264": {
+    "finess": "530000264",
+    "nom": "CH DE LAVAL",
+    "accouchements": 1088,
+    "tauxCesarienne": 22.5,
+    "tauxPeridurale": 75.7,
+    "tauxEpisiotomie": 8.7
+  },
+  "720000033": {
+    "finess": "720000033",
+    "nom": "CH DU MANS",
+    "accouchements": 3346,
+    "tauxCesarienne": 20.8,
+    "tauxPeridurale": 77.3,
+    "tauxEpisiotomie": 6.0
+  },
+  "720000231": {
+    "finess": "720000231",
+    "nom": "CLINIQUE DU TERTRE ROUGE",
+    "accouchements": 1502,
+    "tauxCesarienne": 20.9,
+    "tauxPeridurale": 85.5,
+    "tauxEpisiotomie": 5.7
+  },
+  "720016179": {
+    "finess": "720016179",
+    "nom": "POLE SANTÉ SARTHE ET LOIR",
+    "accouchements": 200,
+    "tauxCesarienne": 20.0,
+    "tauxPeridurale": 82.5,
+    "tauxEpisiotomie": 14.4
+  },
+  "850000118": {
+    "finess": "850000118",
+    "nom": "CLINIQUE SAINT CHARLES",
+    "accouchements": 522,
+    "tauxCesarienne": 19.5,
+    "tauxPeridurale": 67.4,
+    "tauxEpisiotomie": null
+  },
+  "850000142": {
+    "finess": "850000142",
+    "nom": "CHD SITE LA ROCHE SUR YON",
+    "accouchements": 2472,
+    "tauxCesarienne": 15.4,
+    "tauxPeridurale": 85.4,
+    "tauxEpisiotomie": 6.6
+  },
+  "850000175": {
+    "finess": "850000175",
+    "nom": "CH LVO - SITE DE CHALLANS",
+    "accouchements": 570,
+    "tauxCesarienne": 16.7,
+    "tauxPeridurale": 76.6,
+    "tauxEpisiotomie": 6.5
+  },
+  "850000241": {
+    "finess": "850000241",
+    "nom": "CH COTE DE LUMIÈRE",
+    "accouchements": 475,
+    "tauxCesarienne": 17.7,
+    "tauxPeridurale": 76.2,
+    "tauxEpisiotomie": 4.9
+  },
+  "850009630": {
+    "finess": "850009630",
+    "nom": "CH FONTENAY SITE POLE SANTÉ SUD VENDEE",
+    "accouchements": 495,
+    "tauxCesarienne": 16.2,
+    "tauxPeridurale": 65.1,
+    "tauxEpisiotomie": 5.1
+  },
+  "290000033": {
+    "finess": "290000033",
+    "nom": "CH DES PAYS DE MORLAIX",
+    "accouchements": 514,
+    "tauxCesarienne": 23.5,
+    "tauxPeridurale": 76.1,
+    "tauxEpisiotomie": 4.6
+  },
+  "290000058": {
+    "finess": "290000058",
+    "nom": "CHRU BREST SITE HÔPITAL MORVAN",
+    "accouchements": 2065,
+    "tauxCesarienne": 22.3,
+    "tauxPeridurale": 85.3,
+    "tauxEpisiotomie": 5.0
+  },
+  "290000173": {
+    "finess": "290000173",
+    "nom": "CH FERDINAND GRALL LANDERNEAU",
+    "accouchements": 360,
+    "tauxCesarienne": 15.3,
+    "tauxPeridurale": 81.0,
+    "tauxEpisiotomie": 7.5
+  },
+  "290000256": {
+    "finess": "290000256",
+    "nom": "CHRU BREST SITE HÔPITAL DE CARHAIX",
+    "accouchements": 211,
+    "tauxCesarienne": 19.9,
+    "tauxPeridurale": 84.6,
+    "tauxEpisiotomie": 7.7
+  },
+  "290019777": {
+    "finess": "290019777",
+    "nom": "POLYCLINIQUE DE KERAUDREN",
+    "accouchements": 1712,
+    "tauxCesarienne": 20.3,
+    "tauxPeridurale": 93.7,
+    "tauxEpisiotomie": 8.1
+  },
+  "290000025": {
+    "finess": "290000025",
+    "nom": "CHIC QUIMPER",
+    "accouchements": 2126,
+    "tauxCesarienne": 19.7,
+    "tauxPeridurale": 86.4,
+    "tauxEpisiotomie": 2.8
+  },
+  "560000135": {
+    "finess": "560000135",
+    "nom": "GHBS- HÔPITAL DU SCORFF",
+    "accouchements": 2335,
+    "tauxCesarienne": 18.7,
+    "tauxPeridurale": 80.6,
+    "tauxEpisiotomie": 1.8
+  },
+  "560000127": {
+    "finess": "560000127",
+    "nom": "CHBA SITE DE VANNES",
+    "accouchements": 1930,
+    "tauxCesarienne": 24.6,
+    "tauxPeridurale": 82.8,
+    "tauxEpisiotomie": 4.0
+  },
+  "560000192": {
+    "finess": "560000192",
+    "nom": "CH DE PLOERMEL",
+    "accouchements": 567,
+    "tauxCesarienne": 21.9,
+    "tauxPeridurale": 73.6,
+    "tauxEpisiotomie": 7.9
+  },
+  "560008799": {
+    "finess": "560008799",
+    "nom": "CLINIQUE OCEANE",
+    "accouchements": 854,
+    "tauxCesarienne": 21.5,
+    "tauxPeridurale": 84.5,
+    "tauxEpisiotomie": 1.8
+  },
+  "350000121": {
+    "finess": "350000121",
+    "nom": "CH PRIVÉ ST-GREGOIRE",
+    "accouchements": 1753,
+    "tauxCesarienne": 19.6,
+    "tauxPeridurale": 83.8,
+    "tauxEpisiotomie": 4.4
+  },
+  "350000139": {
+    "finess": "350000139",
+    "nom": "CLINIQUE MUTUALISTE LA SAGESSE RENNES",
+    "accouchements": 3533,
+    "tauxCesarienne": 17.2,
+    "tauxPeridurale": 83.2,
+    "tauxEpisiotomie": 3.3
+  },
+  "350000154": {
+    "finess": "350000154",
+    "nom": "CH FOUGERES",
+    "accouchements": 615,
+    "tauxCesarienne": 14.6,
+    "tauxPeridurale": 81.1,
+    "tauxEpisiotomie": 5.1
+  },
+  "350000162": {
+    "finess": "350000162",
+    "nom": "CHIRC SITE REDON",
+    "accouchements": 404,
+    "tauxCesarienne": 18.8,
+    "tauxPeridurale": 56.4,
+    "tauxEpisiotomie": 7.9
+  },
+  "350000188": {
+    "finess": "350000188",
+    "nom": "CH VITRE",
+    "accouchements": 673,
+    "tauxCesarienne": 20.8,
+    "tauxPeridurale": 70.5,
+    "tauxEpisiotomie": 5.3
+  },
+  "350007084": {
+    "finess": "350007084",
+    "nom": "CHRU RENNES SITE HÔPITAL SUD",
+    "accouchements": 3694,
+    "tauxCesarienne": 19.2,
+    "tauxPeridurale": 78.7,
+    "tauxEpisiotomie": 2.6
+  },
+  "350000147": {
+    "finess": "350000147",
+    "nom": "CH SAINT-MALO",
+    "accouchements": 1497,
+    "tauxCesarienne": 18.0,
+    "tauxPeridurale": 79.3,
+    "tauxEpisiotomie": 6.9
+  },
+  "220000012": {
+    "finess": "220000012",
+    "nom": "CH YVES LE FOLL",
+    "accouchements": 1951,
+    "tauxCesarienne": 19.8,
+    "tauxPeridurale": 79.2,
+    "tauxEpisiotomie": 5.6
+  },
+  "220000343": {
+    "finess": "220000343",
+    "nom": "CH GUINGAMP",
+    "accouchements": 135,
+    "tauxCesarienne": 21.5,
+    "tauxPeridurale": 68.9,
+    "tauxEpisiotomie": null
+  },
+  "220000368": {
+    "finess": "220000368",
+    "nom": "CH LANNION",
+    "accouchements": 527,
+    "tauxCesarienne": 24.5,
+    "tauxPeridurale": 78.1,
+    "tauxEpisiotomie": 7.8
+  },
+  "220022800": {
+    "finess": "220022800",
+    "nom": "HÔPITAL PRIVÉ DES COTES D'ARMOR",
+    "accouchements": 897,
+    "tauxCesarienne": 22.3,
+    "tauxPeridurale": 88.4,
+    "tauxEpisiotomie": null
+  },
+  "560000143": {
+    "finess": "560000143",
+    "nom": "CHCB SITE KERIO",
+    "accouchements": 753,
+    "tauxCesarienne": 25.6,
+    "tauxPeridurale": 74.8,
+    "tauxEpisiotomie": 14.3
+  },
+  "160000253": {
+    "finess": "160000253",
+    "nom": "CH D'ANGOULEME",
+    "accouchements": 1335,
+    "tauxCesarienne": 21.0,
+    "tauxPeridurale": 71.4,
+    "tauxEpisiotomie": 5.0
+  },
+  "160013207": {
+    "finess": "160013207",
+    "nom": "CENTRE CLINICAL",
+    "accouchements": 878,
+    "tauxCesarienne": 19.8,
+    "tauxPeridurale": 65.2,
+    "tauxEpisiotomie": 3.3
+  },
+  "160015368": {
+    "finess": "160015368",
+    "nom": "HÔPITAUX DU GRAND COGNAC",
+    "accouchements": 608,
+    "tauxCesarienne": 15.3,
+    "tauxPeridurale": 71.3,
+    "tauxEpisiotomie": 5.2
+  },
+  "170000087": {
+    "finess": "170000087",
+    "nom": "HÔPITAL SAINT-LOUIS - LA ROCHELLE",
+    "accouchements": 1936,
+    "tauxCesarienne": 23.0,
+    "tauxPeridurale": 89.2,
+    "tauxEpisiotomie": 5.9
+  },
+  "170000152": {
+    "finess": "170000152",
+    "nom": "CH ROCHEFORT",
+    "accouchements": 1048,
+    "tauxCesarienne": 17.8,
+    "tauxPeridurale": 70.7,
+    "tauxEpisiotomie": 4.2
+  },
+  "170000103": {
+    "finess": "170000103",
+    "nom": "CH DE SAINTONGE - SAINTES",
+    "accouchements": 1287,
+    "tauxCesarienne": 22.5,
+    "tauxPeridurale": 82.3,
+    "tauxEpisiotomie": 4.8
+  },
+  "790000087": {
+    "finess": "790000087",
+    "nom": "CH DE NIORT",
+    "accouchements": 1738,
+    "tauxCesarienne": 17.1,
+    "tauxPeridurale": 14.4,
+    "tauxEpisiotomie": 4.0
+  },
+  "790019848": {
+    "finess": "790019848",
+    "nom": "SITE HOSPITALIER FAYE L'ABBESSE",
+    "accouchements": 664,
+    "tauxCesarienne": 15.4,
+    "tauxPeridurale": 71.5,
+    "tauxEpisiotomie": 6.9
+  },
+  "860000025": {
+    "finess": "860000025",
+    "nom": "CHU DE POITIERS - SITE CHATELLERAULT",
+    "accouchements": 743,
+    "tauxCesarienne": 15.3,
+    "tauxPeridurale": 81.9,
+    "tauxEpisiotomie": 3.2
+  },
+  "860000223": {
+    "finess": "860000223",
+    "nom": "CHU LA MILETRIE",
+    "accouchements": 2290,
+    "tauxCesarienne": 21.7,
+    "tauxPeridurale": 80.2,
+    "tauxEpisiotomie": 2.8
+  },
+  "860780568": {
+    "finess": "860780568",
+    "nom": "CLINIQUE FIEF DE GRIMOIRE",
+    "accouchements": 721,
+    "tauxCesarienne": 19.0,
+    "tauxPeridurale": 87.8,
+    "tauxEpisiotomie": 8.6
+  },
+  "240000372": {
+    "finess": "240000372",
+    "nom": "CH DE BERGERAC",
+    "accouchements": 612,
+    "tauxCesarienne": 19.1,
+    "tauxPeridurale": 63.0,
+    "tauxEpisiotomie": 3.8
+  },
+  "240000489": {
+    "finess": "240000489",
+    "nom": "CH DE PERIGUEUX",
+    "accouchements": 1398,
+    "tauxCesarienne": 22.4,
+    "tauxPeridurale": 80.9,
+    "tauxEpisiotomie": 6.2
+  },
+  "240000687": {
+    "finess": "240000687",
+    "nom": "CH SARLAT",
+    "accouchements": 160,
+    "tauxCesarienne": 23.1,
+    "tauxPeridurale": 72.4,
+    "tauxEpisiotomie": null
+  },
+  "330000340": {
+    "finess": "330000340",
+    "nom": "MSP BORDEAUX BAGATELLE",
+    "accouchements": 2068,
+    "tauxCesarienne": 17.6,
+    "tauxPeridurale": 90.7,
+    "tauxEpisiotomie": 4.5
+  },
+  "330000555": {
+    "finess": "330000555",
+    "nom": "CH D'ARCACHON",
+    "accouchements": 974,
+    "tauxCesarienne": 18.0,
+    "tauxPeridurale": 73.7,
+    "tauxEpisiotomie": 7.9
+  },
+  "330000571": {
+    "finess": "330000571",
+    "nom": "CH DE LA HAUTE GIRONDE",
+    "accouchements": 303,
+    "tauxCesarienne": 15.8,
+    "tauxPeridurale": 75.7,
+    "tauxEpisiotomie": null
+  },
+  "330000589": {
+    "finess": "330000589",
+    "nom": "CH SUD GIRONDE - SITE LANGON",
+    "accouchements": 671,
+    "tauxCesarienne": 21.2,
+    "tauxPeridurale": 78.1,
+    "tauxEpisiotomie": 5.1
+  },
+  "330000605": {
+    "finess": "330000605",
+    "nom": "CH DE LIBOURNE -R.BOULIN",
+    "accouchements": 1661,
+    "tauxCesarienne": 23.6,
+    "tauxPeridurale": 37.1,
+    "tauxEpisiotomie": 2.1
+  },
+  "330780263": {
+    "finess": "330780263",
+    "nom": "POLYCLINIQUE BORDEAUX RIVE DROITE",
+    "accouchements": 1278,
+    "tauxCesarienne": 13.9,
+    "tauxPeridurale": 85.3,
+    "tauxEpisiotomie": null
+  },
+  "330780479": {
+    "finess": "330780479",
+    "nom": "POLYCLINIQUE BX-NORD AQUITAINE",
+    "accouchements": 2541,
+    "tauxCesarienne": 21.1,
+    "tauxPeridurale": 92.3,
+    "tauxEpisiotomie": null
+  },
+  "330780495": {
+    "finess": "330780495",
+    "nom": "CLINIQUE MUTUALISTE DU MEDOC",
+    "accouchements": 196,
+    "tauxCesarienne": 28.1,
+    "tauxPeridurale": 84.4,
+    "tauxEpisiotomie": null
+  },
+  "330780537": {
+    "finess": "330780537",
+    "nom": "HÔPITAL PRIVÉ WALLERSTEIN",
+    "accouchements": 332,
+    "tauxCesarienne": 23.8,
+    "tauxPeridurale": 85.4,
+    "tauxEpisiotomie": null
+  },
+  "330781360": {
+    "finess": "330781360",
+    "nom": "GROUPEMENT HOSPITALIER PELLEGRIN - CHU",
+    "accouchements": 5407,
+    "tauxCesarienne": 22.2,
+    "tauxPeridurale": 86.6,
+    "tauxEpisiotomie": 4.4
+  },
+  "330782582": {
+    "finess": "330782582",
+    "nom": "POLYCLINIQUE JEAN VILLAR",
+    "accouchements": 985,
+    "tauxCesarienne": 25.0,
+    "tauxPeridurale": 90.7,
+    "tauxEpisiotomie": 1.6
+  },
+  "400000105": {
+    "finess": "400000105",
+    "nom": "CH DAX",
+    "accouchements": 869,
+    "tauxCesarienne": 23.7,
+    "tauxPeridurale": 78.4,
+    "tauxEpisiotomie": 5.6
+  },
+  "400000139": {
+    "finess": "400000139",
+    "nom": "CHIC MONT DE MARSAN ET PAYS DES SOURCES",
+    "accouchements": 1043,
+    "tauxCesarienne": 19.7,
+    "tauxPeridurale": 83.5,
+    "tauxEpisiotomie": 9.1
+  },
+  "470000423": {
+    "finess": "470000423",
+    "nom": "CH AGEN NERAC - HÔPITAL SAINT-ESPRIT",
+    "accouchements": 1521,
+    "tauxCesarienne": 19.3,
+    "tauxPeridurale": 82.2,
+    "tauxEpisiotomie": 6.9
+  },
+  "470000431": {
+    "finess": "470000431",
+    "nom": "CH VILLENEUVE -POLE SANTÉ VILLENEUVOIS",
+    "accouchements": 594,
+    "tauxCesarienne": 18.5,
+    "tauxPeridurale": 78.7,
+    "tauxEpisiotomie": 8.1
+  },
+  "470000480": {
+    "finess": "470000480",
+    "nom": "CH DE MARMANDE - CHIC",
+    "accouchements": 601,
+    "tauxCesarienne": 21.5,
+    "tauxPeridurale": 68.0,
+    "tauxEpisiotomie": 6.8
+  },
+  "640000162": {
+    "finess": "640000162",
+    "nom": "CH COTE BASQUE",
+    "accouchements": 2058,
+    "tauxCesarienne": 16.9,
+    "tauxPeridurale": 88.8,
+    "tauxEpisiotomie": 3.9
+  },
+  "640017646": {
+    "finess": "640017646",
+    "nom": "CH DE SAINT-PALAIS",
+    "accouchements": 316,
+    "tauxCesarienne": 16.8,
+    "tauxPeridurale": 63.9,
+    "tauxEpisiotomie": 5.3
+  },
+  "640018206": {
+    "finess": "640018206",
+    "nom": "CLINIQUE BELHARRA",
+    "accouchements": 1246,
+    "tauxCesarienne": 17.7,
+    "tauxPeridurale": 87.8,
+    "tauxEpisiotomie": 1.4
+  },
+  "640000600": {
+    "finess": "640000600",
+    "nom": "CH DE PAU",
+    "accouchements": 1928,
+    "tauxCesarienne": 19.4,
+    "tauxPeridurale": 85.5,
+    "tauxEpisiotomie": 8.0
+  },
+  "640780946": {
+    "finess": "640780946",
+    "nom": "POLYCLINIQUE PAU PYRENEES SITE NAVARRE",
+    "accouchements": 1052,
+    "tauxCesarienne": 25.8,
+    "tauxPeridurale": 93.7,
+    "tauxEpisiotomie": 5.8
+  },
+  "190000018": {
+    "finess": "190000018",
+    "nom": "CH DUBOIS BRIVE",
+    "accouchements": 1148,
+    "tauxCesarienne": 22.9,
+    "tauxPeridurale": 92.3,
+    "tauxEpisiotomie": 9.6
+  },
+  "190000026": {
+    "finess": "190000026",
+    "nom": "CH COEUR DE CORREZE",
+    "accouchements": 615,
+    "tauxCesarienne": 26.0,
+    "tauxPeridurale": 71.0,
+    "tauxEpisiotomie": null
+  },
+  "190000091": {
+    "finess": "190000091",
+    "nom": "CH D'USSEL",
+    "accouchements": 138,
+    "tauxCesarienne": 21.0,
+    "tauxPeridurale": 78.9,
+    "tauxEpisiotomie": 18.3
+  },
+  "230000820": {
+    "finess": "230000820",
+    "nom": "CH GUERET",
+    "accouchements": 445,
+    "tauxCesarienne": 26.5,
+    "tauxPeridurale": 83.5,
+    "tauxEpisiotomie": 15.3
+  },
+  "870000098": {
+    "finess": "870000098",
+    "nom": "CH SAINT JUNIEN",
+    "accouchements": 301,
+    "tauxCesarienne": 17.3,
+    "tauxPeridurale": 68.3,
+    "tauxEpisiotomie": 7.2
+  },
+  "870000411": {
+    "finess": "870000411",
+    "nom": "CLINIQUE EMAILLEURS-COLOMBIER LIMOGES",
+    "accouchements": 1016,
+    "tauxCesarienne": 21.0,
+    "tauxPeridurale": 81.7,
+    "tauxEpisiotomie": 14.1
+  },
+  "870014859": {
+    "finess": "870014859",
+    "nom": "HÔPITAL DE LA MERE ET DE L'ENFANT",
+    "accouchements": 2353,
+    "tauxCesarienne": 22.9,
+    "tauxPeridurale": 87.5,
+    "tauxEpisiotomie": 12.5
+  },
+  "090000175": {
+    "finess": "090000175",
+    "nom": "CHIVA SITE ST JEAN DE VERGES",
+    "accouchements": 882,
+    "tauxCesarienne": 24.9,
+    "tauxPeridurale": 75.7,
+    "tauxEpisiotomie": 4.8
+  },
+  "090000183": {
+    "finess": "090000183",
+    "nom": "CH ARIEGE COUSERANS SITE ST LIZIER",
+    "accouchements": 118,
+    "tauxCesarienne": 12.7,
+    "tauxPeridurale": 68.9,
+    "tauxEpisiotomie": null
+  },
+  "120000039": {
+    "finess": "120000039",
+    "nom": "CH DE RODEZ HÔPITAL JACQUES PUEL",
+    "accouchements": 1173,
+    "tauxCesarienne": 22.5,
+    "tauxPeridurale": 39.2,
+    "tauxEpisiotomie": 3.2
+  },
+  "120000054": {
+    "finess": "120000054",
+    "nom": "CH VILLEFRANCHE SITE CHARTREUSE",
+    "accouchements": 359,
+    "tauxCesarienne": 20.3,
+    "tauxPeridurale": 71.0,
+    "tauxEpisiotomie": null
+  },
+  "120004569": {
+    "finess": "120004569",
+    "nom": "CH MILLAU",
+    "accouchements": 284,
+    "tauxCesarienne": 23.6,
+    "tauxPeridurale": 72.4,
+    "tauxEpisiotomie": 16.1
+  },
+  "120004668": {
+    "finess": "120004668",
+    "nom": "CH EMILE BOREL ST AFFRIQUE",
+    "accouchements": 147,
+    "tauxCesarienne": 18.4,
+    "tauxPeridurale": 69.2,
+    "tauxEpisiotomie": 10.0
+  },
+  "310000310": {
+    "finess": "310000310",
+    "nom": "CH COMMINGES PYRENEES SITE ST PLANCARD",
+    "accouchements": 450,
+    "tauxCesarienne": 21.8,
+    "tauxPeridurale": 75.9,
+    "tauxEpisiotomie": 15.3
+  },
+  "310016977": {
+    "finess": "310016977",
+    "nom": "HÔPITAUX MERE ET ENFANTS CHU TOULOUSE",
+    "accouchements": 4844,
+    "tauxCesarienne": 23.4,
+    "tauxPeridurale": 87.9,
+    "tauxEpisiotomie": 6.0
+  },
+  "310026083": {
+    "finess": "310026083",
+    "nom": "CLINIQUE SAINT-CYPRIEN RIVE GAUCHE",
+    "accouchements": 3278,
+    "tauxCesarienne": 17.8,
+    "tauxPeridurale": 85.3,
+    "tauxEpisiotomie": 4.3
+  },
+  "310026927": {
+    "finess": "310026927",
+    "nom": "CLINIQUE CAPIO LA CROIX DU SUD",
+    "accouchements": 1669,
+    "tauxCesarienne": 23.2,
+    "tauxPeridurale": 89.2,
+    "tauxEpisiotomie": 1.6
+  },
+  "310780283": {
+    "finess": "310780283",
+    "nom": "NOUVELLE CLINIQUE DE L'UNION",
+    "accouchements": 667,
+    "tauxCesarienne": 18.6,
+    "tauxPeridurale": 89.7,
+    "tauxEpisiotomie": 4.4
+  },
+  "310780382": {
+    "finess": "310780382",
+    "nom": "CLINIQUE AMBROISE PARE",
+    "accouchements": 1453,
+    "tauxCesarienne": 22.9,
+    "tauxPeridurale": 90.4,
+    "tauxEpisiotomie": 6.2
+  },
+  "310781067": {
+    "finess": "310781067",
+    "nom": "HÔPITAL JOSEPH DUCUING",
+    "accouchements": 2285,
+    "tauxCesarienne": 16.1,
+    "tauxPeridurale": 82.8,
+    "tauxEpisiotomie": 3.9
+  },
+  "310781505": {
+    "finess": "310781505",
+    "nom": "CLINIQUE D'OCCITANIE",
+    "accouchements": 454,
+    "tauxCesarienne": 28.6,
+    "tauxPeridurale": 86.4,
+    "tauxEpisiotomie": null
+  },
+  "320000086": {
+    "finess": "320000086",
+    "nom": "CH AUCH EN GASCOGNE",
+    "accouchements": 762,
+    "tauxCesarienne": 17.6,
+    "tauxPeridurale": 83.1,
+    "tauxEpisiotomie": 5.3
+  },
+  "460000110": {
+    "finess": "460000110",
+    "nom": "CH JEAN ROUGIER CAHORS",
+    "accouchements": 608,
+    "tauxCesarienne": 20.2,
+    "tauxPeridurale": 82.5,
+    "tauxEpisiotomie": 9.9
+  },
+  "650000417": {
+    "finess": "650000417",
+    "nom": "CH TARBES LOURDES GESPE SITE TARBES",
+    "accouchements": 872,
+    "tauxCesarienne": 22.7,
+    "tauxPeridurale": 75.4,
+    "tauxEpisiotomie": 7.1
+  },
+  "650780679": {
+    "finess": "650780679",
+    "nom": "CLINIQUE ORMEAU SITE CENTRE",
+    "accouchements": 709,
+    "tauxCesarienne": 28.2,
+    "tauxPeridurale": 82.3,
+    "tauxEpisiotomie": 5.1
+  },
+  "810000505": {
+    "finess": "810000505",
+    "nom": "CH ALBI",
+    "accouchements": 1176,
+    "tauxCesarienne": 22.9,
+    "tauxPeridurale": 80.5,
+    "tauxEpisiotomie": 4.2
+  },
+  "810000521": {
+    "finess": "810000521",
+    "nom": "CHIC CASTRES MAZAMET SITE AUTAN",
+    "accouchements": 1132,
+    "tauxCesarienne": 16.3,
+    "tauxPeridurale": 84.0,
+    "tauxEpisiotomie": 4.7
+  },
+  "810000562": {
+    "finess": "810000562",
+    "nom": "CH LAVAUR SITE GUIRAUD",
+    "accouchements": 758,
+    "tauxCesarienne": 16.5,
+    "tauxPeridurale": 78.0,
+    "tauxEpisiotomie": 3.6
+  },
+  "820000032": {
+    "finess": "820000032",
+    "nom": "CH MONTAUBAN",
+    "accouchements": 1038,
+    "tauxCesarienne": 25.0,
+    "tauxPeridurale": 85.5,
+    "tauxEpisiotomie": 7.5
+  },
+  "820000040": {
+    "finess": "820000040",
+    "nom": "CLINIQUE CROIX SAINT MICHEL",
+    "accouchements": 769,
+    "tauxCesarienne": 22.9,
+    "tauxPeridurale": 70.0,
+    "tauxEpisiotomie": 6.9
+  },
+  "110000023": {
+    "finess": "110000023",
+    "nom": "CH CARCASSONNE",
+    "accouchements": 1490,
+    "tauxCesarienne": 17.7,
+    "tauxPeridurale": 70.6,
+    "tauxEpisiotomie": 7.5
+  },
+  "110000056": {
+    "finess": "110000056",
+    "nom": "CH NARBONNE",
+    "accouchements": 887,
+    "tauxCesarienne": 18.0,
+    "tauxPeridurale": 67.7,
+    "tauxEpisiotomie": 7.6
+  },
+  "300000023": {
+    "finess": "300000023",
+    "nom": "CH ALES CEVENNES",
+    "accouchements": 1064,
+    "tauxCesarienne": 19.8,
+    "tauxPeridurale": 85.2,
+    "tauxEpisiotomie": 6.4
+  },
+  "300000031": {
+    "finess": "300000031",
+    "nom": "CH LOUIS PASTEUR BAGNOLS SUR CEZE",
+    "accouchements": 678,
+    "tauxCesarienne": 18.3,
+    "tauxPeridurale": 77.3,
+    "tauxEpisiotomie": 2.9
+  },
+  "300782117": {
+    "finess": "300782117",
+    "nom": "CHU NIMES CAREMEAU",
+    "accouchements": 2489,
+    "tauxCesarienne": 26.0,
+    "tauxPeridurale": 85.4,
+    "tauxEpisiotomie": 4.6
+  },
+  "300788502": {
+    "finess": "300788502",
+    "nom": "POLYCLINIQUE DU GRAND SUD",
+    "accouchements": 1604,
+    "tauxCesarienne": 22.4,
+    "tauxPeridurale": 88.3,
+    "tauxEpisiotomie": 9.2
+  },
+  "340000033": {
+    "finess": "340000033",
+    "nom": "CH BEZIERS",
+    "accouchements": 1426,
+    "tauxCesarienne": 15.8,
+    "tauxPeridurale": 81.1,
+    "tauxEpisiotomie": 1.5
+  },
+  "340000223": {
+    "finess": "340000223",
+    "nom": "HÔPITAL ST CLAIR HBT SETE",
+    "accouchements": 478,
+    "tauxCesarienne": 22.0,
+    "tauxPeridurale": 80.2,
+    "tauxEpisiotomie": 3.8
+  },
+  "340009885": {
+    "finess": "340009885",
+    "nom": "POLYCLINIQUE CHAMPEAU",
+    "accouchements": 1252,
+    "tauxCesarienne": 21.2,
+    "tauxPeridurale": 90.1,
+    "tauxEpisiotomie": 2.7
+  },
+  "340022979": {
+    "finess": "340022979",
+    "nom": "POLYCLINIQUE ST ROCH",
+    "accouchements": 2932,
+    "tauxCesarienne": 24.6,
+    "tauxPeridurale": 89.5,
+    "tauxEpisiotomie": 15.5
+  },
+  "340780675": {
+    "finess": "340780675",
+    "nom": "CLINIQUE CLEMENTVILLE",
+    "accouchements": 1678,
+    "tauxCesarienne": 22.4,
+    "tauxPeridurale": 81.0,
+    "tauxEpisiotomie": 3.0
+  },
+  "340780741": {
+    "finess": "340780741",
+    "nom": "POLYCLINIQUE SAINTE THERESE",
+    "accouchements": 495,
+    "tauxCesarienne": 19.2,
+    "tauxPeridurale": 79.2,
+    "tauxEpisiotomie": null
+  },
+  "340796663": {
+    "finess": "340796663",
+    "nom": "HÔPITAL ARNAUD DE VILLENEUVE CHU MPT",
+    "accouchements": 3710,
+    "tauxCesarienne": 24.8,
+    "tauxPeridurale": 82.4,
+    "tauxEpisiotomie": 3.3
+  },
+  "480000017": {
+    "finess": "480000017",
+    "nom": "HÔPITAL LOZERE SITE VALLEE DU LOT",
+    "accouchements": 385,
+    "tauxCesarienne": 24.7,
+    "tauxPeridurale": 75.2,
+    "tauxEpisiotomie": 17.6
+  },
+  "660000084": {
+    "finess": "660000084",
+    "nom": "CH PERPIGNAN",
+    "accouchements": 2115,
+    "tauxCesarienne": 24.2,
+    "tauxPeridurale": 81.5,
+    "tauxEpisiotomie": 2.6
+  },
+  "660780669": {
+    "finess": "660780669",
+    "nom": "CLINIQUE NOTRE DAME D ESPERANCE",
+    "accouchements": 2101,
+    "tauxCesarienne": 19.6,
+    "tauxPeridurale": 87.4,
+    "tauxEpisiotomie": 4.0
+  },
+  "380000034": {
+    "finess": "380000034",
+    "nom": "CH PIERRE OUDOT BOURGOIN JALLIEU",
+    "accouchements": 1178,
+    "tauxCesarienne": 23.1,
+    "tauxPeridurale": 76.9,
+    "tauxEpisiotomie": 4.7
+  },
+  "380000174": {
+    "finess": "380000174",
+    "nom": "CH LUCIEN HUSSEL DE VIENNE",
+    "accouchements": 1304,
+    "tauxCesarienne": 18.0,
+    "tauxPeridurale": 78.1,
+    "tauxEpisiotomie": 5.0
+  },
+  "380780197": {
+    "finess": "380780197",
+    "nom": "CLINIQUE SAINT VINCENT DE PAUL",
+    "accouchements": 1139,
+    "tauxCesarienne": 21.4,
+    "tauxPeridurale": 77.4,
+    "tauxEpisiotomie": 6.9
+  },
+  "690000013": {
+    "finess": "690000013",
+    "nom": "CH MONTGELAS",
+    "accouchements": 971,
+    "tauxCesarienne": 15.3,
+    "tauxPeridurale": 58.4,
+    "tauxEpisiotomie": 3.6
+  },
+  "690000021": {
+    "finess": "690000021",
+    "nom": "CH DE SAINTE FOY LES LYON",
+    "accouchements": 970,
+    "tauxCesarienne": 16.0,
+    "tauxPeridurale": 73.9,
+    "tauxEpisiotomie": 4.0
+  },
+  "690007539": {
+    "finess": "690007539",
+    "nom": "HÔPITAL FEMME MERE ENFANT - HCL",
+    "accouchements": 4224,
+    "tauxCesarienne": 23.3,
+    "tauxPeridurale": 79.2,
+    "tauxEpisiotomie": 4.8
+  },
+  "690022959": {
+    "finess": "690022959",
+    "nom": "HÔPITAL PRIVÉ MERE ENFANT NATECIA",
+    "accouchements": 2165,
+    "tauxCesarienne": 29.6,
+    "tauxPeridurale": 90.8,
+    "tauxEpisiotomie": 7.9
+  },
+  "690041132": {
+    "finess": "690041132",
+    "nom": "MEDIPOLE HÔPITAL MUTUALISTE",
+    "accouchements": 2066,
+    "tauxCesarienne": 21.2,
+    "tauxPeridurale": 82.1,
+    "tauxEpisiotomie": 2.3
+  },
+  "690780358": {
+    "finess": "690780358",
+    "nom": "CLINIQUE DU VAL D'OUEST-VENDOME",
+    "accouchements": 2208,
+    "tauxCesarienne": 16.4,
+    "tauxPeridurale": 93.3,
+    "tauxEpisiotomie": 1.9
+  },
+  "690780416": {
+    "finess": "690780416",
+    "nom": "GROUPEMENT HOSPITALIER MUTUALISTE LES PORTES DU SUD",
+    "accouchements": 938,
+    "tauxCesarienne": 22.1,
+    "tauxPeridurale": 72.1,
+    "tauxEpisiotomie": 2.9
+  },
+  "690784137": {
+    "finess": "690784137",
+    "nom": "HÔPITAL LYON SUD - HCL",
+    "accouchements": 1904,
+    "tauxCesarienne": 20.9,
+    "tauxPeridurale": 84.2,
+    "tauxEpisiotomie": 6.0
+  },
+  "690784152": {
+    "finess": "690784152",
+    "nom": "HÔPITAL CROIX-ROUSSE - HCL",
+    "accouchements": 3972,
+    "tauxCesarienne": 20.7,
+    "tauxPeridurale": 92.8,
+    "tauxEpisiotomie": 6.7
+  },
+  "690805361": {
+    "finess": "690805361",
+    "nom": "CH ST JOSEPH ST LUC",
+    "accouchements": 2020,
+    "tauxCesarienne": 17.7,
+    "tauxPeridurale": 87.5,
+    "tauxEpisiotomie": 15.6
+  },
+  "010000024": {
+    "finess": "010000024",
+    "nom": "CH DE FLEYRIAT",
+    "accouchements": 1841,
+    "tauxCesarienne": 15.6,
+    "tauxPeridurale": 83.4,
+    "tauxEpisiotomie": 3.9
+  },
+  "010005239": {
+    "finess": "010005239",
+    "nom": "CH DU HAUT BUGEY - GEOVREISSET",
+    "accouchements": 531,
+    "tauxCesarienne": 14.7,
+    "tauxPeridurale": 71.5,
+    "tauxEpisiotomie": 9.7
+  },
+  "010780203": {
+    "finess": "010780203",
+    "nom": "HÔPITAL PRIVÉ D'AMBERIEU",
+    "accouchements": 561,
+    "tauxCesarienne": 25.7,
+    "tauxPeridurale": 77.5,
+    "tauxEpisiotomie": 7.2
+  },
+  "690000575": {
+    "finess": "690000575",
+    "nom": "CH NORD OUEST - VILLEFRANCHE",
+    "accouchements": 2125,
+    "tauxCesarienne": 18.5,
+    "tauxPeridurale": 80.4,
+    "tauxEpisiotomie": 6.9
+  },
+  "690807367": {
+    "finess": "690807367",
+    "nom": "POLYCLINIQUE DU BEAUJOLAIS",
+    "accouchements": 698,
+    "tauxCesarienne": 21.2,
+    "tauxPeridurale": 84.2,
+    "tauxEpisiotomie": 4.0
+  },
+  "070000609": {
+    "finess": "070000609",
+    "nom": "CH ARDECHE MERIDIONALE - AUBENAS",
+    "accouchements": 598,
+    "tauxCesarienne": 19.6,
+    "tauxPeridurale": 69.0,
+    "tauxEpisiotomie": 6.7
+  },
+  "260000013": {
+    "finess": "260000013",
+    "nom": "CH DE VALENCE",
+    "accouchements": 2509,
+    "tauxCesarienne": 23.3,
+    "tauxPeridurale": 75.7,
+    "tauxEpisiotomie": 5.9
+  },
+  "260000120": {
+    "finess": "260000120",
+    "nom": "HÔPITAUX DROME NORD - ROMANS-SUR-ISERE",
+    "accouchements": 1384,
+    "tauxCesarienne": 21.4,
+    "tauxPeridurale": 77.6,
+    "tauxEpisiotomie": 5.2
+  },
+  "260000138": {
+    "finess": "260000138",
+    "nom": "CH PORTES PROVENCE MONTELIMAR",
+    "accouchements": 1825,
+    "tauxCesarienne": 21.2,
+    "tauxPeridurale": 80.3,
+    "tauxEpisiotomie": 7.4
+  },
+  "010000032": {
+    "finess": "010000032",
+    "nom": "CH BUGEY SUD",
+    "accouchements": 330,
+    "tauxCesarienne": 14.2,
+    "tauxPeridurale": 68.2,
+    "tauxEpisiotomie": null
+  },
+  "730000031": {
+    "finess": "730000031",
+    "nom": "CHMS CHAMBERY NH",
+    "accouchements": 2739,
+    "tauxCesarienne": 18.9,
+    "tauxPeridurale": 83.5,
+    "tauxEpisiotomie": 4.5
+  },
+  "730000080": {
+    "finess": "730000080",
+    "nom": "CH DE SAINT JEAN DE MAURIENNE",
+    "accouchements": 196,
+    "tauxCesarienne": 22.4,
+    "tauxPeridurale": null,
+    "tauxEpisiotomie": 9.2
+  },
+  "730000247": {
+    "finess": "730000247",
+    "nom": "CH DE BOURG ST MAURICE",
+    "accouchements": 180,
+    "tauxCesarienne": 21.7,
+    "tauxPeridurale": 75.2,
+    "tauxEpisiotomie": 10.6
+  },
+  "730000262": {
+    "finess": "730000262",
+    "nom": "CH D'ALBERTVILLE",
+    "accouchements": 762,
+    "tauxCesarienne": 20.5,
+    "tauxPeridurale": 66.8,
+    "tauxEpisiotomie": 2.1
+  },
+  "740000237": {
+    "finess": "740000237",
+    "nom": "CH ANNECY-GENEVOIS SITE ANNECY",
+    "accouchements": 2609,
+    "tauxCesarienne": 20.7,
+    "tauxPeridurale": 81.1,
+    "tauxEpisiotomie": 2.6
+  },
+  "740000302": {
+    "finess": "740000302",
+    "nom": "CH ANNECY-GENEVOIS SITE ST JULIEN EN G",
+    "accouchements": 1010,
+    "tauxCesarienne": 15.4,
+    "tauxPeridurale": 70.0,
+    "tauxEpisiotomie": 2.5
+  },
+  "740000328": {
+    "finess": "740000328",
+    "nom": "HÔPITAUX DU LEMAN",
+    "accouchements": 1352,
+    "tauxCesarienne": 19.2,
+    "tauxPeridurale": 66.1,
+    "tauxEpisiotomie": null
+  },
+  "740014345": {
+    "finess": "740014345",
+    "nom": "HÔPITAL PRIVÉ PAYS DE SAVOIE",
+    "accouchements": 808,
+    "tauxCesarienne": 25.2,
+    "tauxPeridurale": 81.6,
+    "tauxEpisiotomie": null
+  },
+  "740780424": {
+    "finess": "740780424",
+    "nom": "CLINIQUE GENERALE ANNECY",
+    "accouchements": 1168,
+    "tauxCesarienne": 22.3,
+    "tauxPeridurale": 84.9,
+    "tauxEpisiotomie": 4.6
+  },
+  "740781141": {
+    "finess": "740781141",
+    "nom": "CH ALPES LEMAN",
+    "accouchements": 1870,
+    "tauxCesarienne": 19.4,
+    "tauxPeridurale": 84.2,
+    "tauxEpisiotomie": 1.3
+  },
+  "740781224": {
+    "finess": "740781224",
+    "nom": "HÔPITAUX DU MONT BLANC SITE SALLANCHES",
+    "accouchements": 1073,
+    "tauxCesarienne": 19.4,
+    "tauxPeridurale": 80.6,
+    "tauxEpisiotomie": 1.3
+  },
+  "030000061": {
+    "finess": "030000061",
+    "nom": "CH DE MOULINS",
+    "accouchements": 912,
+    "tauxCesarienne": 23.6,
+    "tauxPeridurale": 79.5,
+    "tauxEpisiotomie": 4.9
+  },
+  "030000079": {
+    "finess": "030000079",
+    "nom": "CH DE MONTLUCON",
+    "accouchements": 890,
+    "tauxCesarienne": 18.9,
+    "tauxPeridurale": 79.6,
+    "tauxEpisiotomie": 10.8
+  },
+  "030000087": {
+    "finess": "030000087",
+    "nom": "CH JACQUES LACARIN VICHY",
+    "accouchements": 920,
+    "tauxCesarienne": 18.7,
+    "tauxPeridurale": 47.3,
+    "tauxEpisiotomie": 2.4
+  },
+  "150000032": {
+    "finess": "150000032",
+    "nom": "CH DE SAINT-FLOUR",
+    "accouchements": 217,
+    "tauxCesarienne": 19.4,
+    "tauxPeridurale": 81.1,
+    "tauxEpisiotomie": 8.0
+  },
+  "150000040": {
+    "finess": "150000040",
+    "nom": "CH HENRI MONDOR",
+    "accouchements": 686,
+    "tauxCesarienne": 16.0,
+    "tauxPeridurale": 75.3,
+    "tauxEpisiotomie": 3.8
+  },
+  "430000117": {
+    "finess": "430000117",
+    "nom": "CH EMILE ROUX LE PUY",
+    "accouchements": 861,
+    "tauxCesarienne": 18.2,
+    "tauxPeridurale": 63.1,
+    "tauxEpisiotomie": 10.9
+  },
+  "630000420": {
+    "finess": "630000420",
+    "nom": "CH PAUL ARDIER ISSOIRE",
+    "accouchements": 494,
+    "tauxCesarienne": 16.4,
+    "tauxPeridurale": 82.3,
+    "tauxEpisiotomie": 5.1
+  },
+  "630000446": {
+    "finess": "630000446",
+    "nom": "CH DE THIERS",
+    "accouchements": 329,
+    "tauxCesarienne": 17.6,
+    "tauxPeridurale": 48.0,
+    "tauxEpisiotomie": null
+  },
+  "630781268": {
+    "finess": "630781268",
+    "nom": "HÔPITAL ESTAING - CHU63",
+    "accouchements": 3492,
+    "tauxCesarienne": 19.8,
+    "tauxPeridurale": 87.2,
+    "tauxEpisiotomie": 4.6
+  },
+  "630781839": {
+    "finess": "630781839",
+    "nom": "CLINIQUE CHATAIGNERAIE - BEAUMONT",
+    "accouchements": 1482,
+    "tauxCesarienne": 23.9,
+    "tauxPeridurale": 88.4,
+    "tauxEpisiotomie": 2.7
+  },
+  "380000067": {
+    "finess": "380000067",
+    "nom": "HÔPITAL NORD - CHU38",
+    "accouchements": 2468,
+    "tauxCesarienne": 19.6,
+    "tauxPeridurale": 83.5,
+    "tauxEpisiotomie": 0.6
+  },
+  "380000406": {
+    "finess": "380000406",
+    "nom": "HÔPITAL DE VOIRON - CHU38",
+    "accouchements": 1255,
+    "tauxCesarienne": 15.4,
+    "tauxPeridurale": 73.3,
+    "tauxEpisiotomie": 1.5
+  },
+  "380012658": {
+    "finess": "380012658",
+    "nom": "GROUPEMENT HOSPITALIER MUTUALISTE DE GRENOBLE",
+    "accouchements": 1325,
+    "tauxCesarienne": 15.7,
+    "tauxPeridurale": 75.6,
+    "tauxEpisiotomie": 3.4
+  },
+  "380785956": {
+    "finess": "380785956",
+    "nom": "CLINIQUE DES CEDRES",
+    "accouchements": 757,
+    "tauxCesarienne": 23.5,
+    "tauxPeridurale": 87.9,
+    "tauxEpisiotomie": 4.7
+  },
+  "380786442": {
+    "finess": "380786442",
+    "nom": "CLINIQUE BELLEDONNE",
+    "accouchements": 1459,
+    "tauxCesarienne": 25.2,
+    "tauxPeridurale": 88.2,
+    "tauxEpisiotomie": 6.0
+  },
+  "070000179": {
+    "finess": "070000179",
+    "nom": "CH ARDECHE NORD",
+    "accouchements": 616,
+    "tauxCesarienne": 19.2,
+    "tauxPeridurale": 80.3,
+    "tauxEpisiotomie": 6.6
+  },
+  "420000010": {
+    "finess": "420000010",
+    "nom": "CH DE ROANNE",
+    "accouchements": 1456,
+    "tauxCesarienne": 18.6,
+    "tauxPeridurale": 76.5,
+    "tauxEpisiotomie": 3.4
+  },
+  "420000226": {
+    "finess": "420000226",
+    "nom": "CH DU FOREZ SITE DE MONTBRISON",
+    "accouchements": 690,
+    "tauxCesarienne": 18.6,
+    "tauxPeridurale": 78.3,
+    "tauxEpisiotomie": 7.3
+  },
+  "420000234": {
+    "finess": "420000234",
+    "nom": "CH DE FIRMINY",
+    "accouchements": 1030,
+    "tauxCesarienne": 14.5,
+    "tauxPeridurale": 72.9,
+    "tauxEpisiotomie": 1.8
+  },
+  "420011413": {
+    "finess": "420011413",
+    "nom": "HÔPITAL PRIVÉ DE LA LOIRE",
+    "accouchements": 1367,
+    "tauxCesarienne": 25.5,
+    "tauxPeridurale": 90.7,
+    "tauxEpisiotomie": null
+  },
+  "420780637": {
+    "finess": "420780637",
+    "nom": "CH DU GIER - MCO",
+    "accouchements": 555,
+    "tauxCesarienne": 20.4,
+    "tauxPeridurale": 77.1,
+    "tauxEpisiotomie": 7.2
+  },
+  "420785354": {
+    "finess": "420785354",
+    "nom": "HÔPITAL NORD - CHU42",
+    "accouchements": 2786,
+    "tauxCesarienne": 22.1,
+    "tauxPeridurale": 87.1,
+    "tauxEpisiotomie": 3.2
+  },
+  "040000093": {
+    "finess": "040000093",
+    "nom": "CHIC DE MANOSQUE LOUIS RAFFALLI",
+    "accouchements": 546,
+    "tauxCesarienne": 23.1,
+    "tauxPeridurale": 56.9,
+    "tauxEpisiotomie": 6.0
+  },
+  "040000911": {
+    "finess": "040000911",
+    "nom": "CH DE DIGNE LES BAINS",
+    "accouchements": 310,
+    "tauxCesarienne": 21.0,
+    "tauxPeridurale": 72.7,
+    "tauxEpisiotomie": 17.1
+  },
+  "050000231": {
+    "finess": "050000231",
+    "nom": "CH LES ESCARTONS A BRIANCON",
+    "accouchements": 311,
+    "tauxCesarienne": 28.6,
+    "tauxPeridurale": 63.1,
+    "tauxEpisiotomie": 11.7
+  },
+  "050000348": {
+    "finess": "050000348",
+    "nom": "CHIC DES ALPES DU SUD SITE DE GAP",
+    "accouchements": 839,
+    "tauxCesarienne": 26.0,
+    "tauxPeridurale": 79.4,
+    "tauxEpisiotomie": 6.4
+  },
+  "060000478": {
+    "finess": "060000478",
+    "nom": "CH DE GRASSE",
+    "accouchements": 1784,
+    "tauxCesarienne": 16.6,
+    "tauxPeridurale": 85.3,
+    "tauxEpisiotomie": 4.0
+  },
+  "060000510": {
+    "finess": "060000510",
+    "nom": "CH D'ANTIBES JUAN LES PINS",
+    "accouchements": 940,
+    "tauxCesarienne": 18.9,
+    "tauxPeridurale": 89.6,
+    "tauxEpisiotomie": 10.4
+  },
+  "060000544": {
+    "finess": "060000544",
+    "nom": "CH DE CANNES SIMONE VEIL",
+    "accouchements": 1220,
+    "tauxCesarienne": 18.5,
+    "tauxPeridurale": 85.9,
+    "tauxEpisiotomie": 5.1
+  },
+  "060780517": {
+    "finess": "060780517",
+    "nom": "POLYCLINIQUE SAINT-JEAN",
+    "accouchements": 686,
+    "tauxCesarienne": 26.1,
+    "tauxPeridurale": 86.8,
+    "tauxEpisiotomie": 9.3
+  },
+  "060780756": {
+    "finess": "060780756",
+    "nom": "CLINIQUE SANTA MARIA",
+    "accouchements": 2773,
+    "tauxCesarienne": 32.2,
+    "tauxPeridurale": 91.8,
+    "tauxEpisiotomie": null
+  },
+  "060789195": {
+    "finess": "060789195",
+    "nom": "CHU DE NICE HÔPITAL DE L'ARCHET",
+    "accouchements": 3378,
+    "tauxCesarienne": 22.3,
+    "tauxPeridurale": 90.1,
+    "tauxEpisiotomie": 1.8
+  },
+  "130000409": {
+    "finess": "130000409",
+    "nom": "CHIC SITE D'AIX EN PROVENCE",
+    "accouchements": 1485,
+    "tauxCesarienne": 25.0,
+    "tauxPeridurale": 72.4,
+    "tauxEpisiotomie": 5.1
+  },
+  "130000565": {
+    "finess": "130000565",
+    "nom": "CH GENERAL D'AUBAGNE",
+    "accouchements": 1135,
+    "tauxCesarienne": 20.6,
+    "tauxPeridurale": 77.7,
+    "tauxEpisiotomie": 5.5
+  },
+  "130001225": {
+    "finess": "130001225",
+    "nom": "HÔPITAL DU PAYS SALONAIS",
+    "accouchements": 1141,
+    "tauxCesarienne": 20.0,
+    "tauxPeridurale": 78.5,
+    "tauxEpisiotomie": 4.3
+  },
+  "130002215": {
+    "finess": "130002215",
+    "nom": "CH GENERAL LA CIOTAT",
+    "accouchements": 956,
+    "tauxCesarienne": 18.7,
+    "tauxPeridurale": 77.2,
+    "tauxEpisiotomie": 5.9
+  },
+  "130002827": {
+    "finess": "130002827",
+    "nom": "CH JOSEPH IMBERT D'ARLES",
+    "accouchements": 653,
+    "tauxCesarienne": 16.7,
+    "tauxPeridurale": 77.9,
+    "tauxEpisiotomie": 10.7
+  },
+  "130002835": {
+    "finess": "130002835",
+    "nom": "CH DE MARTIGUES HÔPITAL DES RAYETTES",
+    "accouchements": 1646,
+    "tauxCesarienne": 24.1,
+    "tauxPeridurale": 86.2,
+    "tauxEpisiotomie": 4.4
+  },
+  "130008253": {
+    "finess": "130008253",
+    "nom": "CLINIQUE DE VITROLLES",
+    "accouchements": 790,
+    "tauxCesarienne": 21.6,
+    "tauxPeridurale": 83.8,
+    "tauxEpisiotomie": 5.3
+  },
+  "130780521": {
+    "finess": "130780521",
+    "nom": "APHM HÔPITAL NORD",
+    "accouchements": 2348,
+    "tauxCesarienne": 26.3,
+    "tauxPeridurale": 88.7,
+    "tauxEpisiotomie": 4.7
+  },
+  "130783236": {
+    "finess": "130783236",
+    "nom": "APHM HÔPITAL LA CONCEPTION",
+    "accouchements": 2618,
+    "tauxCesarienne": 28.3,
+    "tauxPeridurale": 80.2,
+    "tauxEpisiotomie": 7.0
+  },
+  "130783327": {
+    "finess": "130783327",
+    "nom": "CLINIQUE BOUCHARD",
+    "accouchements": 1560,
+    "tauxCesarienne": 26.8,
+    "tauxPeridurale": 88.4,
+    "tauxEpisiotomie": 1.0
+  },
+  "130784713": {
+    "finess": "130784713",
+    "nom": "CLINIQUE BEAUREGARD",
+    "accouchements": 2037,
+    "tauxCesarienne": 24.2,
+    "tauxPeridurale": 90.2,
+    "tauxEpisiotomie": null
+  },
+  "130785652": {
+    "finess": "130785652",
+    "nom": "HÔPITAL SAINT JOSEPH",
+    "accouchements": 4443,
+    "tauxCesarienne": 19.3,
+    "tauxPeridurale": 94.3,
+    "tauxEpisiotomie": 0.6
+  },
+  "130786445": {
+    "finess": "130786445",
+    "nom": "ETOILE MATERNITE CATHOLIQUE",
+    "accouchements": 2535,
+    "tauxCesarienne": 21.9,
+    "tauxPeridurale": 92.9,
+    "tauxEpisiotomie": 5.5
+  },
+  "830000279": {
+    "finess": "830000279",
+    "nom": "CH JEAN MARCEL DE BRIGNOLES",
+    "accouchements": 559,
+    "tauxCesarienne": 15.9,
+    "tauxPeridurale": 72.3,
+    "tauxEpisiotomie": 12.1
+  },
+  "830000287": {
+    "finess": "830000287",
+    "nom": "CH LA DRACENIE DE DRAGUIGNAN",
+    "accouchements": 964,
+    "tauxCesarienne": 18.7,
+    "tauxPeridurale": 77.6,
+    "tauxEpisiotomie": 4.6
+  },
+  "830000295": {
+    "finess": "830000295",
+    "nom": "CH DE HYERES MARIE JOSEE TREFFOT",
+    "accouchements": 799,
+    "tauxCesarienne": 17.3,
+    "tauxPeridurale": 67.8,
+    "tauxEpisiotomie": 11.2
+  },
+  "830000311": {
+    "finess": "830000311",
+    "nom": "CHIC DE FREJUS SAINT RAPHAEL",
+    "accouchements": 1222,
+    "tauxCesarienne": 18.2,
+    "tauxPeridurale": 76.4,
+    "tauxEpisiotomie": 3.4
+  },
+  "830000337": {
+    "finess": "830000337",
+    "nom": "CH DE SAINT TROPEZ",
+    "accouchements": 367,
+    "tauxCesarienne": 24.0,
+    "tauxPeridurale": 92.8,
+    "tauxEpisiotomie": 12.5
+  },
+  "830000345": {
+    "finess": "830000345",
+    "nom": "CHITS CH SAINTE MUSSE",
+    "accouchements": 2952,
+    "tauxCesarienne": 20.1,
+    "tauxPeridurale": 75.1,
+    "tauxEpisiotomie": 3.9
+  },
+  "830100434": {
+    "finess": "830100434",
+    "nom": "CLINIQUE SAINT JEAN",
+    "accouchements": 1252,
+    "tauxCesarienne": 30.5,
+    "tauxPeridurale": 89.9,
+    "tauxEpisiotomie": null
+  },
+  "840000285": {
+    "finess": "840000285",
+    "nom": "POLYCLINIQUE URBAIN V",
+    "accouchements": 946,
+    "tauxCesarienne": 30.0,
+    "tauxPeridurale": 82.0,
+    "tauxEpisiotomie": 2.9
+  },
+  "840000392": {
+    "finess": "840000392",
+    "nom": "CH DE CARPENTRAS",
+    "accouchements": 1010,
+    "tauxCesarienne": 15.7,
+    "tauxPeridurale": 77.0,
+    "tauxEpisiotomie": 5.4
+  },
+  "840000418": {
+    "finess": "840000418",
+    "nom": "CHIC DE CAVAILLON LAURIS",
+    "accouchements": 442,
+    "tauxCesarienne": 24.9,
+    "tauxPeridurale": 71.7,
+    "tauxEpisiotomie": 6.3
+  },
+  "840000483": {
+    "finess": "840000483",
+    "nom": "CH LOUIS GIORGI D'ORANGE",
+    "accouchements": 750,
+    "tauxCesarienne": 20.1,
+    "tauxPeridurale": 69.9,
+    "tauxEpisiotomie": 2.2
+  },
+  "840000491": {
+    "finess": "840000491",
+    "nom": "CHIC SITE DE PERTUIS",
+    "accouchements": 682,
+    "tauxCesarienne": 16.7,
+    "tauxPeridurale": 82.4,
+    "tauxEpisiotomie": 2.8
+  },
+  "840001861": {
+    "finess": "840001861",
+    "nom": "CH D'AVIGNON HENRI DUFFAUT",
+    "accouchements": 2848,
+    "tauxCesarienne": 17.8,
+    "tauxPeridurale": 75.6,
+    "tauxEpisiotomie": 1.2
+  },
+  "2A0000154": {
+    "finess": "2A0000154",
+    "nom": "CLINIQUE DU SUD DE LA CORSE",
+    "accouchements": 208,
+    "tauxCesarienne": 24.0,
+    "tauxPeridurale": 70.3,
+    "tauxEpisiotomie": null
+  },
+  "2A0004842": {
+    "finess": "2A0004842",
+    "nom": "CH ND LA MISERICORDE",
+    "accouchements": 926,
+    "tauxCesarienne": 20.7,
+    "tauxPeridurale": 92.0,
+    "tauxEpisiotomie": 8.0
+  },
+  "2B0000012": {
+    "finess": "2B0000012",
+    "nom": "CH DE BASTIA",
+    "accouchements": 1166,
+    "tauxCesarienne": 29.4,
+    "tauxPeridurale": 83.0,
+    "tauxEpisiotomie": 7.4
+  },
+  "2B0000145": {
+    "finess": "2B0000145",
+    "nom": "POLYCLINIQUE LA RESIDENCE MAYMARD",
+    "accouchements": 135,
+    "tauxCesarienne": 29.6,
+    "tauxPeridurale": 96.8,
+    "tauxEpisiotomie": null
+  },
+  "970500039": {
+    "finess": "970500039",
+    "nom": "CH FRANCOIS DUNAN",
+    "accouchements": 29,
+    "tauxCesarienne": 44.8,
+    "tauxPeridurale": null,
+    "tauxEpisiotomie": null
+  }
+}

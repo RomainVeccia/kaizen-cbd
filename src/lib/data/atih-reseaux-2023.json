@@ -1,0 +1,242 @@
+{
+  "01": {
+    "code": "01",
+    "label": "01-RESEAU SECURITE NAISSANCE NAITRE ENSEMBLE",
+    "accouchements": 11022,
+    "tauxCesarienne": 22.0,
+    "tauxPeridurale": 76.9,
+    "tauxEpisiotomie": 5.6
+  },
+  "03": {
+    "code": "03",
+    "label": "03-RESEAU AURORE",
+    "accouchements": 8196,
+    "tauxCesarienne": 22.0,
+    "tauxPeridurale": 85.9,
+    "tauxEpisiotomie": 5.7
+  },
+  "07": {
+    "code": "07",
+    "label": "07-RESEAU PERINAT CENTRE-VAL DE LOIRE",
+    "accouchements": 6952,
+    "tauxCesarienne": 21.2,
+    "tauxPeridurale": 78.6,
+    "tauxEpisiotomie": 5.4
+  },
+  "09": {
+    "code": "09",
+    "label": "09-RESEAU PERINATAL LORRAIN",
+    "accouchements": 8698,
+    "tauxCesarienne": 21.8,
+    "tauxPeridurale": 85.8,
+    "tauxEpisiotomie": 4.8
+  },
+  "11": {
+    "code": "11",
+    "label": "11-RESEAU PERINATAL DU VAL DE MARNE",
+    "accouchements": 5841,
+    "tauxCesarienne": 27.6,
+    "tauxPeridurale": 89.7,
+    "tauxEpisiotomie": 8.1
+  },
+  "13": {
+    "code": "13",
+    "label": "13-PERINAT IF SUD",
+    "accouchements": 4699,
+    "tauxCesarienne": 26.8,
+    "tauxPeridurale": 88.9,
+    "tauxEpisiotomie": 18.0
+  },
+  "14": {
+    "code": "14",
+    "label": "14-NAITRE EN ALSACE",
+    "accouchements": 5972,
+    "tauxCesarienne": 25.7,
+    "tauxPeridurale": 46.3,
+    "tauxEpisiotomie": 1.4
+  },
+  "16": {
+    "code": "16",
+    "label": "16-RESEAU MATERNITE EN YVELINES ET PERNATALITE ACTIVE",
+    "accouchements": 4070,
+    "tauxCesarienne": 29.3,
+    "tauxPeridurale": 87.4,
+    "tauxEpisiotomie": 6.4
+  },
+  "17": {
+    "code": "17",
+    "label": "17-RESEAU PERNATAL DU VAL D'OISE",
+    "accouchements": 7134,
+    "tauxCesarienne": 21.9,
+    "tauxPeridurale": 76.4,
+    "tauxEpisiotomie": 6.8
+  },
+  "18": {
+    "code": "18",
+    "label": "18-RESEAU PERINATAL DE BOURGOGNE",
+    "accouchements": 2969,
+    "tauxCesarienne": 18.1,
+    "tauxPeridurale": 79.3,
+    "tauxEpisiotomie": 0.6
+  },
+  "23": {
+    "code": "23",
+    "label": "23-RESEAU PERINATAL DE CHAMPAGNE-ARDENNE",
+    "accouchements": 4431,
+    "tauxCesarienne": 23.7,
+    "tauxPeridurale": 82.7,
+    "tauxEpisiotomie": 3.3
+  },
+  "24": {
+    "code": "24",
+    "label": "24-RESEAU PERINATAL DES 2 SAVOIE",
+    "accouchements": 2739,
+    "tauxCesarienne": 18.9,
+    "tauxPeridurale": 83.5,
+    "tauxEpisiotomie": 4.5
+  },
+  "25": {
+    "code": "25",
+    "label": "25-RESEAU DE SANTE PERINATALE DES HAUTS DE SEINE",
+    "accouchements": 6643,
+    "tauxCesarienne": 24.1,
+    "tauxPeridurale": 91.5,
+    "tauxEpisiotomie": 6.2
+  },
+  "26": {
+    "code": "26",
+    "label": "26-RESEAU PERINATAL DE FRANCHE-COMTE",
+    "accouchements": 2636,
+    "tauxCesarienne": 13.0,
+    "tauxPeridurale": 84.7,
+    "tauxEpisiotomie": 0.6
+  },
+  "27": {
+    "code": "27",
+    "label": "27-RESEAU PERINATAL DE LA REUNION",
+    "accouchements": 6134,
+    "tauxCesarienne": 21.8,
+    "tauxPeridurale": 77.5,
+    "tauxEpisiotomie": 2.9
+  },
+  "30": {
+    "code": "30",
+    "label": "30-RESEAU DE SANTE PERINATALE D'AUVERGNE",
+    "accouchements": 3492,
+    "tauxCesarienne": 19.8,
+    "tauxPeridurale": 87.2,
+    "tauxEpisiotomie": 4.6
+  },
+  "35": {
+    "code": "35",
+    "label": "35-RESEAU PERINATAL ALPES ISERE",
+    "accouchements": 2468,
+    "tauxCesarienne": 19.6,
+    "tauxPeridurale": 83.5,
+    "tauxEpisiotomie": 0.6
+  },
+  "41": {
+    "code": "41",
+    "label": "41-RESEAU PERINAT GUYANE",
+    "accouchements": 3547,
+    "tauxCesarienne": 22.3,
+    "tauxPeridurale": 48.5,
+    "tauxEpisiotomie": 3.1
+  },
+  "42": {
+    "code": "42",
+    "label": "42-RESEAU SANTE PERINAT MATNIK",
+    "accouchements": 2297,
+    "tauxCesarienne": 19.8,
+    "tauxPeridurale": 75.5,
+    "tauxEpisiotomie": 4.5
+  },
+  "44": {
+    "code": "44",
+    "label": "44-NAITRE DANS L'EST FRANCILIEN",
+    "accouchements": 9490,
+    "tauxCesarienne": 26.2,
+    "tauxPeridurale": 87.8,
+    "tauxEpisiotomie": 7.5
+  },
+  "45": {
+    "code": "45",
+    "label": "45-RESEAU ELENA",
+    "accouchements": 2786,
+    "tauxCesarienne": 22.1,
+    "tauxPeridurale": 87.1,
+    "tauxEpisiotomie": 3.2
+  },
+  "46": {
+    "code": "46",
+    "label": "46-NAITRE EN GUADELOUPE",
+    "accouchements": 2920,
+    "tauxCesarienne": 21.6,
+    "tauxPeridurale": 65.9,
+    "tauxEpisiotomie": 1.0
+  },
+  "47": {
+    "code": "47",
+    "label": "47-RESEAU DE SANTE PERINATAL PARISIEN",
+    "accouchements": 13794,
+    "tauxCesarienne": 26.0,
+    "tauxPeridurale": 92.6,
+    "tauxEpisiotomie": 8.0
+  },
+  "48": {
+    "code": "48",
+    "label": "48-RESEAU MEDITERRANNEE",
+    "accouchements": 8344,
+    "tauxCesarienne": 25.3,
+    "tauxPeridurale": 86.7,
+    "tauxEpisiotomie": 4.2
+  },
+  "49": {
+    "code": "49",
+    "label": "49-RESEAU PERINAT NOUVELLE AQUITAINE",
+    "accouchements": 14036,
+    "tauxCesarienne": 21.1,
+    "tauxPeridurale": 85.9,
+    "tauxEpisiotomie": 5.9
+  },
+  "50": {
+    "code": "50",
+    "label": "50-RESEAU DE PERINATALITE OCCITANIE",
+    "accouchements": 13158,
+    "tauxCesarienne": 24.4,
+    "tauxPeridurale": 84.9,
+    "tauxEpisiotomie": 4.5
+  },
+  "51": {
+    "code": "51",
+    "label": "51-RESEAU PERINATALITE BRETAGNE",
+    "accouchements": 9640,
+    "tauxCesarienne": 21.1,
+    "tauxPeridurale": 81.0,
+    "tauxEpisiotomie": 4.0
+  },
+  "52": {
+    "code": "52",
+    "label": "52-OREHANE",
+    "accouchements": 19330,
+    "tauxCesarienne": 22.0,
+    "tauxPeridurale": 75.0,
+    "tauxEpisiotomie": 3.4
+  },
+  "53": {
+    "code": "53",
+    "label": "53-RESEAU PERINATALITE DE NORMANDIE",
+    "accouchements": 10010,
+    "tauxCesarienne": 22.3,
+    "tauxPeridurale": 83.5,
+    "tauxEpisiotomie": 5.3
+  },
+  "54": {
+    "code": "54",
+    "label": "54-MAYOTTE",
+    "accouchements": 9326,
+    "tauxCesarienne": 14.8,
+    "tauxPeridurale": 17.2,
+    "tauxEpisiotomie": 1.3
+  }
+}

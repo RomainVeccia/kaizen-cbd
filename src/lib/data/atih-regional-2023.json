@@ -1,0 +1,296 @@
+{
+  "01-RESEAU SECURITE NAISSANCE NAITRE ENSEMBLE": {
+    "label": "01-RESEAU SECURITE NAISSANCE NAITRE ENSEMBLE",
+    "tauxCesarienne": 19.9,
+    "tauxEpisiotomie": 5.4,
+    "tauxPeridurale": 79.0
+  },
+  "03-RESEAU AURORE": {
+    "label": "03-RESEAU AURORE",
+    "tauxCesarienne": 20.7,
+    "tauxEpisiotomie": 5.9,
+    "tauxPeridurale": 81.8
+  },
+  "07-RESEAU PERINAT CENTRE-VAL DE LOIRE": {
+    "label": "07-RESEAU PERINAT CENTRE-VAL DE LOIRE",
+    "tauxCesarienne": 21.8,
+    "tauxEpisiotomie": 7.5,
+    "tauxPeridurale": 79.6
+  },
+  "09-RESEAU PERINATAL LORRAIN": {
+    "label": "09-RESEAU PERINATAL LORRAIN",
+    "tauxCesarienne": 21.2,
+    "tauxEpisiotomie": 4.9,
+    "tauxPeridurale": 82.5
+  },
+  "11-RESEAU PERINATAL DU VAL DE MARNE": {
+    "label": "11-RESEAU PERINATAL DU VAL DE MARNE",
+    "tauxCesarienne": 24.4,
+    "tauxEpisiotomie": 7.7,
+    "tauxPeridurale": 89.0
+  },
+  "13-PERINAT IF SUD": {
+    "label": "13-PERINAT IF SUD",
+    "tauxCesarienne": 24.9,
+    "tauxEpisiotomie": 11.3,
+    "tauxPeridurale": 83.0
+  },
+  "14-NAITRE EN ALSACE": {
+    "label": "14-NAITRE EN ALSACE",
+    "tauxCesarienne": 23.2,
+    "tauxEpisiotomie": 2.5,
+    "tauxPeridurale": 58.9
+  },
+  "16-RESEAU MATERNITE EN YVELINES ET PERNATALITE ACTIVE": {
+    "label": "16-RESEAU MATERNITE EN YVELINES ET PERNATALITE ACTIVE",
+    "tauxCesarienne": 26.1,
+    "tauxEpisiotomie": 7.2,
+    "tauxPeridurale": 87.7
+  },
+  "17-RESEAU PERNATAL DU VAL D'OISE": {
+    "label": "17-RESEAU PERNATAL DU VAL D'OISE",
+    "tauxCesarienne": 22.3,
+    "tauxEpisiotomie": 7.4,
+    "tauxPeridurale": 80.6
+  },
+  "18-RESEAU PERINATAL DE BOURGOGNE": {
+    "label": "18-RESEAU PERINATAL DE BOURGOGNE",
+    "tauxCesarienne": 18.9,
+    "tauxEpisiotomie": 2.5,
+    "tauxPeridurale": 83.2
+  },
+  "23-RESEAU PERINATAL DE CHAMPAGNE-ARDENNE": {
+    "label": "23-RESEAU PERINATAL DE CHAMPAGNE-ARDENNE",
+    "tauxCesarienne": 23.0,
+    "tauxEpisiotomie": 3.6,
+    "tauxPeridurale": 82.5
+  },
+  "24-RESEAU PERINATAL DES 2 SAVOIE": {
+    "label": "24-RESEAU PERINATAL DES 2 SAVOIE",
+    "tauxCesarienne": 19.8,
+    "tauxEpisiotomie": 2.7,
+    "tauxPeridurale": 77.7
+  },
+  "25-RESEAU DE SANTE PERINATALE DES HAUTS DE SEINE": {
+    "label": "25-RESEAU DE SANTE PERINATALE DES HAUTS DE SEINE",
+    "tauxCesarienne": 22.4,
+    "tauxEpisiotomie": 7.4,
+    "tauxPeridurale": 88.8
+  },
+  "26-RESEAU PERINATAL DE FRANCHE-COMTE": {
+    "label": "26-RESEAU PERINATAL DE FRANCHE-COMTE",
+    "tauxCesarienne": 14.2,
+    "tauxEpisiotomie": 1.1,
+    "tauxPeridurale": 76.3
+  },
+  "27-RESEAU PERINATAL DE LA REUNION": {
+    "label": "27-RESEAU PERINATAL DE LA REUNION",
+    "tauxCesarienne": 21.1,
+    "tauxEpisiotomie": 3.5,
+    "tauxPeridurale": 73.8
+  },
+  "30-RESEAU DE SANTE PERINATALE D'AUVERGNE": {
+    "label": "30-RESEAU DE SANTE PERINATALE D'AUVERGNE",
+    "tauxCesarienne": 19.9,
+    "tauxEpisiotomie": 5.1,
+    "tauxPeridurale": 77.9
+  },
+  "35-RESEAU PERINATAL ALPES ISERE": {
+    "label": "35-RESEAU PERINATAL ALPES ISERE",
+    "tauxCesarienne": 19.7,
+    "tauxEpisiotomie": 2.7,
+    "tauxPeridurale": 81.4
+  },
+  "41-RESEAU PERINAT GUYANE": {
+    "label": "41-RESEAU PERINAT GUYANE",
+    "tauxCesarienne": 17.9,
+    "tauxEpisiotomie": 2.5,
+    "tauxPeridurale": 36.4
+  },
+  "42-RESEAU SANTE PERINAT MATNIK": {
+    "label": "42-RESEAU SANTE PERINAT MATNIK",
+    "tauxCesarienne": 19.7,
+    "tauxEpisiotomie": 4.1,
+    "tauxPeridurale": 77.4
+  },
+  "44-NAITRE DANS L'EST FRANCILIEN": {
+    "label": "44-NAITRE DANS L'EST FRANCILIEN",
+    "tauxCesarienne": 23.6,
+    "tauxEpisiotomie": 9.0,
+    "tauxPeridurale": 84.5
+  },
+  "45-RESEAU ELENA": {
+    "label": "45-RESEAU ELENA",
+    "tauxCesarienne": 20.5,
+    "tauxEpisiotomie": 3.5,
+    "tauxPeridurale": 82.0
+  },
+  "46-NAITRE EN GUADELOUPE": {
+    "label": "46-NAITRE EN GUADELOUPE",
+    "tauxCesarienne": 21.0,
+    "tauxEpisiotomie": 1.4,
+    "tauxPeridurale": 64.2
+  },
+  "47-RESEAU DE SANTE PERINATAL PARISIEN": {
+    "label": "47-RESEAU DE SANTE PERINATAL PARISIEN",
+    "tauxCesarienne": 24.3,
+    "tauxEpisiotomie": 6.5,
+    "tauxPeridurale": 90.3
+  },
+  "48-RESEAU MEDITERRANNEE": {
+    "label": "48-RESEAU MEDITERRANNEE",
+    "tauxCesarienne": 22.6,
+    "tauxEpisiotomie": 4.1,
+    "tauxPeridurale": 83.5
+  },
+  "49-RESEAU PERINAT NOUVELLE AQUITAINE": {
+    "label": "49-RESEAU PERINAT NOUVELLE AQUITAINE",
+    "tauxCesarienne": 20.5,
+    "tauxEpisiotomie": 5.3,
+    "tauxPeridurale": 79.1
+  },
+  "50-RESEAU DE PERINATALITE OCCITANIE": {
+    "label": "50-RESEAU DE PERINATALITE OCCITANIE",
+    "tauxCesarienne": 21.7,
+    "tauxEpisiotomie": 5.5,
+    "tauxPeridurale": 82.3
+  },
+  "51-RESEAU PERINATALITE BRETAGNE": {
+    "label": "51-RESEAU PERINATALITE BRETAGNE",
+    "tauxCesarienne": 20.1,
+    "tauxEpisiotomie": 4.5,
+    "tauxPeridurale": 81.7
+  },
+  "52-OREHANE": {
+    "label": "52-OREHANE",
+    "tauxCesarienne": 21.5,
+    "tauxEpisiotomie": 4.7,
+    "tauxPeridurale": 78.9
+  },
+  "53-RESEAU PERINATALITE DE NORMANDIE": {
+    "label": "53-RESEAU PERINATALITE DE NORMANDIE",
+    "tauxCesarienne": 20.4,
+    "tauxEpisiotomie": 6.5,
+    "tauxPeridurale": 79.9
+  },
+  "54-MAYOTTE": {
+    "label": "54-MAYOTTE",
+    "tauxCesarienne": 14.8,
+    "tauxEpisiotomie": 1.3,
+    "tauxPeridurale": 17.2
+  },
+  "01-GUADELOUPE": {
+    "label": "01-GUADELOUPE",
+    "tauxCesarienne": 21.0,
+    "tauxEpisiotomie": 1.4,
+    "tauxPeridurale": 64.3
+  },
+  "02-MARTINIQUE": {
+    "label": "02-MARTINIQUE",
+    "tauxCesarienne": 19.7,
+    "tauxEpisiotomie": 4.1,
+    "tauxPeridurale": 77.4
+  },
+  "03-GUYANE": {
+    "label": "03-GUYANE",
+    "tauxCesarienne": 17.9,
+    "tauxEpisiotomie": 2.5,
+    "tauxPeridurale": 36.4
+  },
+  "04-LA RÉUNION": {
+    "label": "04-LA RÉUNION",
+    "tauxCesarienne": 21.1,
+    "tauxEpisiotomie": 3.5,
+    "tauxPeridurale": 73.8
+  },
+  "06-MAYOTTE": {
+    "label": "06-MAYOTTE",
+    "tauxCesarienne": 14.8,
+    "tauxEpisiotomie": 1.3,
+    "tauxPeridurale": 17.2
+  },
+  "11-ILE-DE-FRANCE": {
+    "label": "11-ILE-DE-FRANCE",
+    "tauxCesarienne": 23.9,
+    "tauxEpisiotomie": 7.9,
+    "tauxPeridurale": 86.7
+  },
+  "24-CENTRE-VAL DE LOIRE": {
+    "label": "24-CENTRE-VAL DE LOIRE",
+    "tauxCesarienne": 21.8,
+    "tauxEpisiotomie": 7.5,
+    "tauxPeridurale": 79.6
+  },
+  "27-BOURGOGNE-FRANCHE-COMTÉ": {
+    "label": "27-BOURGOGNE-FRANCHE-COMTÉ",
+    "tauxCesarienne": 16.9,
+    "tauxEpisiotomie": 1.9,
+    "tauxPeridurale": 80.1
+  },
+  "28-NORMANDIE": {
+    "label": "28-NORMANDIE",
+    "tauxCesarienne": 20.4,
+    "tauxEpisiotomie": 6.5,
+    "tauxPeridurale": 79.9
+  },
+  "32-HAUTS-DE-FRANCE": {
+    "label": "32-HAUTS-DE-FRANCE",
+    "tauxCesarienne": 21.5,
+    "tauxEpisiotomie": 4.7,
+    "tauxPeridurale": 78.9
+  },
+  "44-GRAND EST": {
+    "label": "44-GRAND EST",
+    "tauxCesarienne": 22.4,
+    "tauxEpisiotomie": 3.7,
+    "tauxPeridurale": 73.8
+  },
+  "52-PAYS DE LA LOIRE": {
+    "label": "52-PAYS DE LA LOIRE",
+    "tauxCesarienne": 19.9,
+    "tauxEpisiotomie": 5.4,
+    "tauxPeridurale": 79.0
+  },
+  "53-BRETAGNE": {
+    "label": "53-BRETAGNE",
+    "tauxCesarienne": 20.1,
+    "tauxEpisiotomie": 4.5,
+    "tauxPeridurale": 81.7
+  },
+  "75-NOUVELLE-AQUITAINE": {
+    "label": "75-NOUVELLE-AQUITAINE",
+    "tauxCesarienne": 20.5,
+    "tauxEpisiotomie": 5.3,
+    "tauxPeridurale": 79.1
+  },
+  "76-OCCITANIE": {
+    "label": "76-OCCITANIE",
+    "tauxCesarienne": 21.7,
+    "tauxEpisiotomie": 5.5,
+    "tauxPeridurale": 82.3
+  },
+  "84-AUVERGNE-RHÔNE-ALPES": {
+    "label": "84-AUVERGNE-RHÔNE-ALPES",
+    "tauxCesarienne": 20.3,
+    "tauxEpisiotomie": 4.7,
+    "tauxPeridurale": 80.5
+  },
+  "93-PROVENCE-ALPES-CÔTE D'AZUR": {
+    "label": "93-PROVENCE-ALPES-CÔTE D'AZUR",
+    "tauxCesarienne": 22.4,
+    "tauxEpisiotomie": 4.0,
+    "tauxPeridurale": 83.4
+  },
+  "94-CORSE": {
+    "label": "94-CORSE",
+    "tauxCesarienne": 25.7,
+    "tauxEpisiotomie": 7.2,
+    "tauxPeridurale": 86.2
+  },
+  "TOM/COM": {
+    "label": "TOM/COM",
+    "tauxCesarienne": 44.8,
+    "tauxEpisiotomie": null,
+    "tauxPeridurale": null
+  }
+}
