@@ -91,7 +91,8 @@ export function useTable<T extends { id: string }>(
 
       const { data: row, error: insertError } = await supabase
         .from(tableName)
-        .insert(payload)
+        // eslint-disable-next-line @typescript-eslint/no-explicit-any
+        .insert(payload as any)
         .select()
         .single();
 
@@ -117,7 +118,8 @@ export function useTable<T extends { id: string }>(
 
       const { data: row, error: updateError } = await supabase
         .from(tableName)
-        .update(updates)
+        // eslint-disable-next-line @typescript-eslint/no-explicit-any
+        .update(updates as any)
         .eq("id", id)
         .select()
         .single();
@@ -219,7 +221,8 @@ export function useSingleRow<T extends { id: string }>(
 
       const { data: row, error: updateError } = await supabase
         .from(tableName)
-        .update(updates)
+        // eslint-disable-next-line @typescript-eslint/no-explicit-any
+        .update(updates as any)
         .eq("id", data.id)
         .select()
         .single();

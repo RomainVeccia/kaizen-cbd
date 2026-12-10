@@ -112,5 +112,17 @@ a { transition: color 0.2s ease; }
   background: linear-gradient(180deg, var(--beige) 0%, var(--vert-pale) 100%);
 }
 
+/* === Aliases admin (compatibilité composants copiés) === */
+:root {
+  --brown: var(--noir);
+  --brown-light: #3a3a3a;
+}
+
+@theme inline {
+  --color-brown: var(--brown);
+  --color-brown-light: var(--brown-light);
+  --color-terracotta-light: var(--vert-light);
+}
+
 /* === Smooth scroll === */
 html { scroll-behavior: smooth; }

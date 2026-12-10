@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "src/app/api/admin/testimonials/route.ts": {
+      "maxDuration": 30
+    },
+    "src/app/api/admin/products/route.ts": {
+      "maxDuration": 30
+    }
+  }
+}
