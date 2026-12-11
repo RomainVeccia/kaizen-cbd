@@ -17,7 +17,7 @@ export default function Header() {
     <header className="sticky top-0 z-50 bg-beige/95 backdrop-blur-sm border-b border-vert-pale">
       <div className="container-site px-5 md:px-12 h-16 flex items-center justify-between">
         <Link href="/" className="font-heading text-xl font-semibold text-noir tracking-wide">
-          Kaizen <span className="text-primary">CBD</span>
+          nomdetaboutique <span className="text-primary">CBD</span>
         </Link>
 
         {/* Desktop nav */}

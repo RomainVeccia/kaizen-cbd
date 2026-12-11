@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="container-site px-5 md:px-12 py-12 grid gap-8 md:grid-cols-3">
         <div>
           <p className="font-heading text-lg text-white font-semibold mb-3">
-            Kaizen <span className="text-vert-light">CBD</span>
+            nomdetaboutique <span className="text-vert-light">CBD</span>
           </p>
           <p className="leading-relaxed">
             Votre boutique CBD de confiance à Châtillon.
@@ -39,7 +39,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/10 px-5 md:px-12 py-4 container-site flex flex-col sm:flex-row justify-between gap-2">
-        <p>© {year} Kaizen Compagnie CBD. Tous droits réservés.</p>
+        <p>© {year} nomdetaboutique. Tous droits réservés.</p>
         <p>Produits légaux — THC &lt; 0,3 % conformément à la réglementation française.</p>
       </div>
     </footer>

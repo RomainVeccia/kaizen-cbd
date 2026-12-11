@@ -24,7 +24,7 @@ export default function LoginPage() {
     <div className="min-h-screen bg-beige flex items-center justify-center px-4">
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
-          <h1 className="font-heading text-4xl text-primary">Kaizen <span className="text-noir">CBD</span></h1>
+          <h1 className="font-heading text-4xl text-primary">nomdetaboutique <span className="text-noir">CBD</span></h1>
           <p className="text-muted mt-2">Espace administration</p>
         </div>
 

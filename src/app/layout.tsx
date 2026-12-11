@@ -18,11 +18,11 @@ const cormorant = Cormorant_Garamond({
 export const metadata: Metadata = {
   metadataBase: new URL("https://kaizen-cbd.fr"),
   title: {
-    default: "Kaizen Compagnie CBD — Boutique CBD à Châtillon (92)",
-    template: "%s | Kaizen Compagnie CBD",
+    default: "nomdetaboutique — Boutique CBD à Châtillon (92)",
+    template: "%s | nomdetaboutique",
   },
   description:
-    "Kaizen Compagnie CBD, votre boutique de CBD à Châtillon (92320). Huiles, fleurs, cosmétiques CBD. Conseil personnalisé, produits de qualité. Ouvert du mardi au dimanche.",
+    "nomdetaboutique, votre boutique de CBD à Châtillon (92320). Huiles, fleurs, cosmétiques CBD. Conseil personnalisé, produits de qualité. Ouvert du mardi au dimanche.",
   keywords: [
     "CBD Châtillon",
     "boutique CBD 92",
@@ -31,13 +31,13 @@ export const metadata: Metadata = {
     "fleurs CBD",
     "cosmétiques CBD",
     "CBD légal France",
-    "Kaizen CBD",
+    "nomdetaboutique",
   ],
   openGraph: {
     type: "website",
     locale: "fr_FR",
     url: "https://kaizen-cbd.fr",
-    siteName: "Kaizen Compagnie CBD",
+    siteName: "nomdetaboutique",
   },
 };
 

@@ -16,3 +16,4 @@ out/
 .vercel/
 npm-debug.log*
 .env*.local
+.vercel

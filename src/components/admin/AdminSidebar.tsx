@@ -21,7 +21,7 @@ export default function AdminSidebar() {
     <aside className="w-64 bg-brown min-h-screen flex flex-col shrink-0">
       <div className="p-6 border-b border-white/10">
         <Link href="/admin">
-          <h2 className="font-heading text-xl text-white">Kaizen <span className="text-vert-light">CBD</span></h2>
+          <h2 className="font-heading text-xl text-white">nomdetaboutique <span className="text-vert-light">CBD</span></h2>
           <p className="text-xs text-white/50 mt-1">Administration</p>
         </Link>
       </div>

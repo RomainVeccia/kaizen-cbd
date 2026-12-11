@@ -19,7 +19,7 @@ interface SiteSettings {
 
 const defaultSettings: SiteSettings = {
   id: "default",
-  site_name: "Kaizen Compagnie CBD",
+  site_name: "nomdetaboutique",
   site_description: "Votre boutique CBD à Châtillon (92)",
   email: "contact@kaizen-cbd.fr",
   phone: "07 83 96 99 11",

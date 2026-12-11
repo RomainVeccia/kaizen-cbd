@@ -12,7 +12,7 @@ export default function PhilosophieSection() {
             </h2>
             <div className="space-y-4 text-gris leading-relaxed">
               <p>
-                <strong className="text-noir">Kaizen</strong> est un mot japonais qui signifie
+                <strong className="text-noir">nomdetaboutique</strong> est un mot japonais qui signifie
                 « amélioration continue ». C'est notre philosophie : vous accompagner dans
                 une démarche de bien-être progressive, à votre rythme.
               </p>
